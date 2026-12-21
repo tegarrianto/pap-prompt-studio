@@ -13,6 +13,8 @@ Generator prompt foto modern yang membaca seluruh pilihan dari `bank.md`.
 - Smart auto mix & match dengan compatibility presets
 - Searchable menu, field lock, dan 10 pilihan variasi sekaligus
 - Advanced controls untuk kamera, lensa, exposure, cuaca, rambut, makeup, aksesori, warna, skin rendering, serta camera imperfections
+- Professional app shell dengan sidebar, workflow tabs, command palette, prompt inspector, compatibility score, dan autosave
+- Searchable custom dropdowns, project import/export JSON, undo, multi-reference board, serta quality diagnostics
 
 ## Menjalankan lokal
 
