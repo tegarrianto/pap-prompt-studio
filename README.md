@@ -1,6 +1,6 @@
 # PAP Prompt Studio
 
-Generator prompt foto statis yang membaca seluruh pilihan dari `dist/bank.md`.
+Generator prompt foto modern yang membaca seluruh pilihan dari `bank.md`.
 
 ## Fitur
 
@@ -10,13 +10,16 @@ Generator prompt foto statis yang membaca seluruh pilihan dari `dist/bank.md`.
 - Riwayat dan preset custom melalui localStorage
 - Responsive, dark/light mode, tanpa framework dan tanpa backend
 - Siap untuk GitHub Pages
+- Smart auto mix & match dengan compatibility presets
+- Searchable menu, field lock, dan 10 pilihan variasi sekaligus
+- Advanced controls untuk kamera, lensa, exposure, cuaca, rambut, makeup, aksesori, warna, skin rendering, serta camera imperfections
 
 ## Menjalankan lokal
 
 Karena aplikasi mengambil `bank.md` menggunakan `fetch`, jalankan web server sederhana:
 
 ```bash
-python3 -m http.server 8080 -d dist
+python3 -m http.server 8080
 ```
 
 Buka `http://localhost:8080`.
@@ -32,8 +35,8 @@ git remote add origin https://github.com/USERNAME/NAMA-REPO.git
 git push -u origin main
 ```
 
-Untuk GitHub Pages, pilih **Settings → Pages → Deploy from a branch**, branch `main`, folder `/dist`.
+Untuk GitHub Pages, pilih **Settings → Pages → Deploy from a branch**, branch `main`, folder `/ (root)`.
 
 ## Memperbarui pilihan
 
-Edit `dist/bank.md` dengan struktur heading dan bullet yang sama. Menu generator akan membaca opsi baru secara otomatis.
+Edit `bank.md` dengan struktur heading dan bullet yang sama. Menu generator akan membaca opsi baru secara otomatis.
