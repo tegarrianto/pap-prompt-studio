@@ -1,0 +1,2075 @@
+# Bank Ide Foto Lengkap
+
+Kumpulan opsi modular untuk menyusun prompt foto realistis, PAP, portrait, fashion, lifestyle, editorial, dan cinematic. Setiap pilihan dapat dicampur lintas bagian selama pose, angle, framing, lokasi, cahaya, dan outfit tetap masuk akal.
+
+## 1. Jenis foto
+
+### Berdasarkan cara pengambilan
+
+- Selfie kamera depan
+- Selfie kamera belakang melalui cermin
+- Mirror selfie full-body
+- Mirror selfie half-body
+- Mirror selfie duduk
+- Selfie ultrawide 0.5x
+- Selfie close-up
+- Selfie dari atas kepala
+- Selfie sambil berjalan
+- Selfie sambil rebahan
+- Selfie berdua atau group selfie
+- Timer shot
+- Tripod self-portrait
+- Candid difotoin orang lain
+- Candid pura-pura tidak sadar kamera
+- Paparazzi-style candid
+- Over-the-shoulder candid
+- POV shot
+- POV pasangan
+- First-person lifestyle shot
+- Webcam-style photo
+- Photobooth strip
+- CCTV aesthetic
+- Disposable-camera snapshot
+- Polaroid-style snapshot
+- Screenshot video call
+- Live-photo frame aesthetic
+
+### Berdasarkan genre
+
+- Portrait klasik
+- Environmental portrait
+- Lifestyle portrait
+- Beauty portrait
+- Glamour portrait
+- Fashion portrait
+- Editorial fashion
+- High-fashion editorial
+- Street-style fashion
+- Lookbook fashion
+- E-commerce catalog
+- Campaign advertising
+- Commercial lifestyle
+- Personal branding portrait
+- Corporate portrait
+- Graduation portrait
+- Maternity portrait
+- Couple portrait
+- Family portrait
+- Friendship portrait
+- Pet portrait
+- Documentary portrait
+- Travel portrait
+- Street photography
+- Urban photography
+- Architecture portrait
+- Indoor lifestyle
+- Outdoor lifestyle
+- Café lifestyle
+- Campus lifestyle
+- Workplace lifestyle
+- Fitness portrait
+- Sports action portrait
+- Dance portrait
+- Music/concert portrait
+- Cosplay portrait
+- Character portrait
+- Fantasy portrait
+- Fine-art portrait
+- Conceptual portrait
+- Surreal portrait
+- Cinematic still
+- Film-still recreation
+- Album-cover portrait
+- Magazine-cover portrait
+- Poster portrait
+- Noir portrait
+- Retro portrait
+- Y2K portrait
+- Analog-film portrait
+- Instant-film portrait
+- Black-and-white portrait
+- Monochrome color portrait
+- Silhouette portrait
+- Shadow portrait
+- Reflection portrait
+- Double-exposure portrait
+- Motion-blur portrait
+- Long-exposure portrait
+- Light-painting portrait
+- Levitation photo
+- Forced-perspective photo
+- Miniature-effect photo
+- Macro detail photo
+- Close-up beauty detail
+- Outfit detail shot
+- Flat lay
+- Knolling layout
+- Still life
+- Food lifestyle photo
+- Product-in-use photo
+- Behind-the-scenes photo
+- Before-and-after photo
+- Photo dump / daily dump
+- Three-frame vertical collage
+- Contact sheet
+- Reference sheet karakter
+- Headshot grid
+- Full-body turnaround sheet
+- Feature/beauty breakdown
+
+## 2. Jenis angle kamera
+
+### Berdasarkan ketinggian
+
+- Eye level
+- Slightly above eye level
+- Slightly below eye level
+- High angle
+- Extreme high angle
+- Top-down 90° / bird's-eye view
+- Overhead flat-lay angle
+- Low angle
+- Extreme low angle / worm's-eye view
+- Ground-level angle
+- Floor-level upward angle
+- Waist-level camera
+- Chest-level camera
+- Shoulder-level camera
+- Knee-level camera
+- Hip-level candid
+- Drone/aerial angle
+
+### Berdasarkan arah terhadap subjek
+
+- Direct front view
+- Straight-on symmetrical view
+- Three-quarter front 30°
+- Three-quarter front 45°
+- Three-quarter front 60°
+- Side profile 90°
+- Near-profile 70–80°
+- Three-quarter back
+- Direct back view
+- Over-the-shoulder
+- Reverse over-the-shoulder
+- Looking past the subject
+- Profile with head turned to camera
+- Body away, face back to camera
+- Diagonal cross-frame angle
+- Corner-of-room angle
+- Doorway perspective
+- Hallway perspective
+- Through-window angle
+- Through-mirror angle
+- Reflection-only angle
+- Between-objects / voyeuristic angle
+- Peeking-around-corner angle
+
+### Berdasarkan orientasi dan karakter lensa
+
+- Level horizon
+- Dutch angle ringan 5–10°
+- Dutch angle dramatis 20–35°
+- Tilted-phone casual angle
+- Ultrawide 0.5x immersive
+- Wide-angle environmental
+- Normal perspective 35–50 mm equivalent
+- Portrait compression 70–105 mm equivalent
+- Telephoto candid compression
+- Fisheye angle
+- Macro angle
+- Close-focus wide angle
+- Distorted edge-of-frame ultrawide
+- Centered symmetrical angle
+- Off-center observational angle
+- Low front ultrawide
+- High front selfie angle
+- Arm's-length selfie angle
+- Camera resting on table
+- Camera resting on floor
+- Camera hidden behind foreground
+- Camera inside cabinet/fridge
+- Camera from passenger seat
+- Camera from back seat
+- Camera through car windshield
+- Camera through side mirror
+- Camera from staircase above
+- Camera from staircase below
+- Camera from balcony
+- Camera from bed footboard
+- Camera from pillow/bedside
+
+## 3. Pose tubuh dan tangan
+
+### Berdiri
+
+- Berdiri tegak menghadap kamera
+- Berdiri 45° dengan kepala kembali ke kamera
+- Berat badan pada satu kaki
+- Satu lutut sedikit menekuk
+- Kaki menyilang santai
+- Satu kaki maju
+- Kaki selebar bahu
+- Contrapposto klasik
+- Bersandar ke dinding dengan bahu
+- Bersandar ke dinding dengan punggung
+- Menempel di sudut dinding
+- Bersandar pada railing
+- Bersandar pada meja/counter
+- Berdiri di ambang pintu
+- Berdiri sambil menoleh ke belakang
+- Berdiri membelakangi kamera lalu melihat balik
+- Berdiri dengan tubuh memanjang/stretching
+- Berdiri sambil berjinjit
+- Berdiri sambil memutar pinggang
+- Berdiri dengan rok/jaket tertiup angin
+- Berdiri sambil memainkan ujung pakaian
+- Berdiri sambil memegang tas
+- Berdiri sambil mengenakan/melepas jaket
+- Berdiri sambil memasukkan satu tangan ke saku
+- Kedua tangan di saku
+- Tangan di pinggang
+- Kedua tangan di belakang tubuh
+- Kedua tangan di atas kepala
+- Satu tangan di atas kepala
+- Tangan menyilang di dada
+- Memeluk tubuh sendiri
+
+### Duduk dan berjongkok
+
+- Duduk tegak di kursi
+- Duduk menyamping di kursi
+- Duduk terbalik menghadap sandaran kursi
+- Duduk di ujung kursi
+- Duduk dengan kaki menyilang
+- Duduk dengan pergelangan kaki menyilang
+- Duduk satu kaki ditekuk di kursi
+- Duduk kedua lutut ditarik dekat dada
+- Duduk santai bersandar
+- Duduk membungkuk sedikit ke depan
+- Duduk siku di lutut
+- Duduk tangan menopang dagu
+- Duduk di lantai bersila
+- Duduk di lantai kaki ke samping
+- Duduk di lantai satu lutut terangkat
+- Duduk di tangga
+- Duduk di ambang jendela
+- Duduk di meja/counter
+- Duduk di kap mobil
+- Duduk di tepi kolam
+- Duduk di pasir
+- Duduk di trotoar
+- Duduk di ranjang
+- Duduk di sofa sambil meringkuk
+- Berjongkok menghadap kamera
+- Berjongkok menyamping
+- Deep squat fashion pose
+- Half-kneeling pose
+- Berlutut tegak
+- Berlutut sambil duduk di tumit
+
+### Rebahan dan lantai
+
+- Telentang menatap kamera
+- Telentang melihat ke samping
+- Tengkurap menopang dagu
+- Tengkurap kaki terangkat
+- Rebahan menyamping
+- Fetal/curl-up pose
+- Rebahan kepala dekat kamera
+- Rebahan dengan tangan di atas kepala
+- Rebahan satu lutut terangkat
+- Rebahan di sofa dengan kaki menggantung
+- Rebahan diagonal di ranjang
+- Rebahan di rumput
+- Rebahan di pasir
+- Berbaring di lantai dengan pakaian menyebar
+- Floor pose dilihat top-down
+
+### Gerakan dan candid action
+
+- Berjalan menuju kamera
+- Berjalan menjauh lalu menoleh
+- Menyeberang jalan
+- Naik/turun tangga
+- Berlari kecil
+- Melompat
+- Berputar/twirling
+- Mengayunkan rok
+- Menendang ringan ke depan
+- Menari bebas
+- Stretching pagi
+- Yoga pose sederhana
+- Mengikat tali sepatu
+- Mengenakan sepatu
+- Membuka pintu
+- Menarik tirai
+- Membuka jendela
+- Mengambil barang di rak
+- Membaca buku
+- Menulis jurnal
+- Mengetik laptop
+- Scroll ponsel
+- Menelepon
+- Memotret dengan kamera
+- Minum dari gelas
+- Menyeruput sedotan
+- Mengaduk kopi
+- Memasak
+- Memotong bahan makanan
+- Mencuci piring
+- Melipat pakaian
+- Menyiram tanaman
+- Membawa belanjaan
+- Menata makeup
+- Mengoles skincare
+- Memakai parfum
+- Memeriksa outfit di cermin
+- Memasang anting
+- Memakai kacamata
+- Melepas kacamata
+- Memegang payung
+- Mengendarai sepeda
+- Duduk di motor/mobil
+
+### Pose tangan dan interaksi wajah/rambut
+
+- Tangan membingkai wajah
+- Telapak tangan di pipi
+- Ujung jari menyentuh pipi
+- Tangan menopang dagu
+- Jari di bawah dagu
+- Menutup satu mata dengan tangan
+- Menutup mulut saat tertawa
+- Finger heart
+- Peace sign
+- Double peace sign
+- Tiny peace dekat mata
+- Thumbs up
+- Menunjuk kamera
+- Jari telunjuk di bibir / shh gesture
+- Blow-kiss hand gesture
+- Waving
+- Salute ringan
+- Membentuk hati dengan dua tangan
+- Menyentuh kalung
+- Memegang kerah
+- Menarik hoodie string
+- Memegang tali tas
+- Memegang ujung lengan panjang
+- Memegang hem baju secara natural
+- Memegang pinggang sendiri
+- Satu tangan di perut
+- Kedua tangan di perut
+- Tangan di paha
+- Tangan di lutut
+- Tangan menggantung rileks
+- Jari saling terkait
+- Tangan terlipat di belakang punggung
+- Merapikan poni
+- Menyelipkan rambut ke telinga
+- Mengibaskan rambut
+- Memegang ponytail
+- Mengikat rambut
+- Melepas ikat rambut
+- Kedua tangan merapikan rambut
+- Satu tangan mengusap tengkuk
+- Tangan di belakang kepala
+
+## 4. Ekspresi
+
+### Netral dan lembut
+
+- Neutral relaxed face
+- Soft gaze
+- Gentle closed-mouth smile
+- Subtle smile
+- Warm smile
+- Shy smile
+- Sleepy expression
+- Calm expression
+- Peaceful expression
+- Serene expression
+- Dreamy gaze
+- Distant gaze
+- Thoughtful expression
+- Curious expression
+- Innocent expression
+- Slightly awkward candid smile
+- Natural mid-breath expression
+- Relaxed eyes, parted lips
+
+### Ceria dan playful
+
+- Big cheerful smile
+- Laughing naturally
+- Mid-laugh candid
+- Giggle with eyes closed
+- Excited wide eyes
+- Playful grin
+- Cheeky smirk
+- Mischievous smile
+- Tongue-out playful
+- Tiny tongue peek
+- Duck face halus
+- Exaggerated pout
+- Scrunched nose smile
+- Puffing cheeks
+- Raised eyebrows
+- One eyebrow raised
+- Surprised open mouth
+- Mock shocked expression
+- Wink kiri
+- Wink kanan
+- Eye smile
+- Looking amused off-camera
+
+### Fashion, editorial, dan intens
+
+- Serious model face
+- Confident direct gaze
+- Intense eye contact
+- Fierce expression
+- Stoic expression
+- Cool detached gaze
+- Mysterious expression
+- Brooding expression
+- Sultry gaze
+- Half-lidded eyes
+- Chin-up power expression
+- Defiant expression
+- Rebellious smirk
+- Editorial blank stare
+- Melancholic gaze
+- Vulnerable expression
+- Teary-eyed expression
+- Quiet sadness
+- Frustrated expression
+- Annoyed side-eye
+- Skeptical look
+- Bored expression
+- Deadpan humor
+- Tired-after-a-long-day look
+
+### Arah pandangan
+
+- Menatap langsung lensa
+- Melihat sedikit di atas kamera
+- Melihat sedikit di bawah kamera
+- Melihat ke kiri frame
+- Melihat ke kanan frame
+- Melihat ke bawah dengan mata tertutup
+- Melihat ke atas
+- Menatap bahu sendiri
+- Menatap tangan/objek
+- Menatap pantulan cermin
+- Melirik kamera dari samping
+- Menoleh spontan ke sumber suara
+- Mata tertutup menikmati cahaya
+- Mata tertutup sambil tersenyum
+- Menatap jauh ke horizon
+- Menatap teman di luar frame
+
+## 5. Framing
+
+### Berdasarkan ukuran subjek
+
+- Extreme close-up: mata/bibir/detail
+- Detail shot: tangan, aksesori, bahan pakaian
+- Tight face close-up
+- Headshot
+- Head and shoulders
+- Bust shot / dada ke atas
+- Upper-body / torso shot
+- Chest-to-head portrait
+- Waist-up / medium shot
+- Hip-up / three-quarter portrait
+- Knee-up / cowboy shot
+- Three-quarter body
+- Full-body
+- Wide full-body dengan lingkungan
+- Long shot
+- Extreme long shot / establishing shot
+- Tiny subject in vast landscape
+- Silhouette full-body
+
+### Komposisi dalam frame
+
+- Centered composition
+- Symmetrical composition
+- Rule of thirds kiri
+- Rule of thirds kanan
+- Subject at lower third
+- Subject at upper third
+- Negative space kiri
+- Negative space kanan
+- Negative space atas
+- Negative space bawah
+- Fill the frame
+- Tight crop
+- Loose crop dengan headroom
+- No headroom editorial crop
+- Cropped forehead beauty framing
+- Crop di bahu
+- Crop di pinggang
+- Crop di paha
+- Crop di lutut secara aman
+- Frame within a frame
+- Doorway framing
+- Window framing
+- Arch framing
+- Mirror framing
+- Foreground foliage framing
+- Foreground fabric framing
+- Foreground object blur
+- Layered foreground-middle-background
+- Leading-lines composition
+- Vanishing-point composition
+- Diagonal composition
+- Triangular composition
+- Golden-ratio composition
+- Repeating-pattern composition
+- Pattern interruption
+- Balanced asymmetry
+- Intentional imbalance
+- Split-screen composition
+- Reflection plus subject
+- Subject duplicated in mirrors
+- Half-face hidden by foreground
+- Peek-through framing
+- Bottom-heavy composition
+- Top-heavy composition
+- Edge-of-frame candid
+- Off-kilter snapshot crop
+- Smartphone accidental crop aesthetic
+
+### Rasio dan format
+
+- Portrait 9:16
+- Portrait 4:5
+- Portrait 3:4
+- Classic 2:3 portrait
+- Square 1:1
+- Landscape 16:9
+- Landscape 3:2
+- Cinematic 2.39:1
+- Vertical diptych
+- Horizontal diptych
+- Three-photo vertical collage
+- Three-photo horizontal strip
+- Four-panel grid
+- 3x3 contact sheet
+- 4x3 headshot grid
+- Polaroid border
+- Magazine cover layout with copy space
+- Wallpaper framing with clean clock area
+
+## 6. Lokasi
+
+### Rumah, kos, dan interior privat
+
+- Kamar tidur rapi
+- Kamar tidur lived-in / sedikit berantakan
+- Sisi ranjang
+- Depan cermin full-body
+- Meja belajar
+- Walk-in closet
+- Lemari pakaian terbuka
+- Ruang tamu
+- Sofa
+- Karpet ruang keluarga
+- Dapur
+- Kitchen island
+- Area makan
+- Balkon apartemen/kos
+- Dekat jendela
+- Lorong interior
+- Tangga rumah
+- Laundry room
+- Area jemuran
+- Kamar mandi depan wastafel
+- Bathtub
+- Shower area berkabut
+- Depan vanity mirror
+- Rooftop kost
+- Teras rumah
+- Garasi
+- Home studio
+- Reading nook
+
+### Publik indoor
+
+- Coffee shop minimalis
+- Café industrial
+- Café vintage
+- Bakery
+- Restoran fine dining
+- Restoran casual
+- Food court
+- Convenience store/minimarket
+- Supermarket aisle
+- Mall corridor
+- Escalator
+- Elevator
+- Lobby hotel
+- Kamar hotel
+- Lorong hotel
+- Rooftop bar
+- Co-working space
+- Kantor modern
+- Meeting room
+- Perpustakaan
+- Toko buku
+- Galeri seni
+- Museum
+- Bioskop lobby
+- Arcade
+- Karaoke room
+- Gym
+- Yoga/pilates studio
+- Salon
+- Studio makeup
+- Laundry koin
+- Stasiun kereta
+- Peron stasiun
+- Terminal bandara
+- Lounge bandara
+- Dalam pesawat
+- Rumah sakit/klinik secara kontekstual
+- Kampus
+- Ruang kelas
+- Laboratorium
+- Workshop teknik
+- Studio desain
+- Photography studio seamless backdrop
+
+### Urban outdoor
+
+- Trotoar kota
+- Zebra cross
+- Gang sempit
+- Jalan dengan mural
+- Dinding beton
+- Dinding bata
+- Pintu rolling door
+- Area pertokoan
+- Depan convenience store malam hari
+- Parkiran terbuka
+- Basement parking
+- Rooftop parking
+- Jembatan penyeberangan
+- Flyover
+- Underpass
+- Halte bus
+- Bus stop bercahaya
+- Stasiun outdoor
+- Area gedung kaca
+- Distrik bisnis
+- Kawasan heritage
+- Kota tua
+- Pasar tradisional
+- Night market
+- Street-food lane
+- Taman kota
+- Playground
+- Lapangan basket
+- Skatepark
+- Lapangan futsal
+- Stadion
+- Gang neon / cyberpunk street
+- Billboard district
+- Construction site aman
+- Industrial warehouse
+- Container yard
+
+### Alam dan wisata
+
+- Pantai
+- Tepi ombak
+- Pasir pantai
+- Tebing pantai
+- Beach club
+- Dermaga
+- Marina
+- Perahu/yacht
+- Kolam renang
+- Poolside lounger
+- Underwater/pool photo
+- Air terjun
+- Sungai
+- Danau
+- Tepi danau berkabut
+- Hutan
+- Hutan pinus
+- Kebun raya
+- Padang rumput
+- Sawah
+- Kebun bunga
+- Kebun teh
+- Perkebunan
+- Bukit
+- Pegunungan
+- Jalur hiking
+- Camping ground
+- Tenda
+- Desert/dune aesthetic
+- Gua
+- Formasi batu
+- Salju
+- Ski resort
+- Lookout/viewpoint
+- Sunrise viewpoint
+- Sunset cliff
+
+### Transportasi dan perjalanan
+
+- Dalam mobil kursi penumpang
+- Kursi pengemudi saat parkir
+- Kursi belakang mobil
+- Depan mobil
+- Samping mobil
+- Dalam taksi/rideshare
+- Dalam bus
+- Dalam kereta
+- Pintu kereta
+- Sepeda
+- Motor saat parkir
+- SPBU
+- Rest area
+- Jalan pedesaan
+- Jalan pegunungan
+- Motel roadside
+- Stasiun tua
+- Airport drop-off
+- Baggage claim
+
+### Latar konseptual/studio
+
+- Seamless putih
+- Seamless abu-abu
+- Seamless hitam
+- Solid pastel
+- Color-block backdrop
+- Gradient backdrop
+- Fabric drape backdrop
+- Crumpled-paper backdrop
+- Metallic foil backdrop
+- Projected pattern
+- Venetian-blind shadows
+- Water-reflection projection
+- Cloud set
+- Floral set
+- Retro bedroom set
+- Futuristic metallic set
+- Minimalist cube set
+- Monochrome room
+- Giant prop set
+- Empty theater stage
+- Black-box studio
+
+## 7. Waktu dan pencahayaan
+
+### Waktu alami
+
+- Pre-dawn / blue-black hour
+- Blue hour sebelum matahari terbit
+- Sunrise
+- Early morning lembut
+- Pagi cerah
+- Pagi mendung
+- Late morning
+- Midday / matahari tepat di atas
+- Siang dengan open shade
+- Afternoon daylight
+- Late afternoon
+- Golden hour sore
+- Sunset
+- Afterglow
+- Blue hour setelah sunset
+- Dusk / senja gelap
+- Nighttime urban
+- Late night indoor
+- Midnight ambience
+- Rainy daylight
+- Rainy night
+- Overcast soft daylight
+- Foggy morning
+- Hazy afternoon
+
+### Arah cahaya
+
+- Front lighting
+- Three-quarter front lighting
+- Side lighting 90°
+- Split lighting
+- Backlighting
+- Rim lighting
+- Edge lighting
+- Top lighting
+- Underlighting
+- Butterfly lighting
+- Loop lighting
+- Rembrandt lighting
+- Broad lighting
+- Short lighting
+- Cross lighting
+- Clamshell beauty lighting
+- Flat beauty lighting
+- Window-side lighting
+- Window backlight
+- Doorway light
+- Skylight illumination
+
+### Kualitas dan sumber cahaya
+
+- Soft diffused daylight
+- Hard direct sunlight
+- Open-shade light
+- Dappled sunlight dari dedaunan
+- Window light
+- Sheer-curtain diffused light
+- Cloudy softbox effect
+- Bounce flash
+- Direct on-camera flash
+- Off-camera flash
+- Bare-bulb flash
+- Softbox light
+- Octabox light
+- Beauty dish
+- Ring light
+- Umbrella light
+- LED panel
+- Tube LED
+- Practical lamp light
+- Bedside lamp
+- Desk lamp
+- Ceiling light
+- Fluorescent room light
+- Convenience-store fluorescent
+- Streetlamp
+- Car-headlight illumination
+- Candlelight
+- Fireplace light
+- Neon lighting
+- RGB lighting
+- Projector light
+- Phone-screen glow
+- Laptop-screen glow
+- TV-screen glow
+- Refrigerator light
+- Flashlight/torch light
+- Fairy lights
+- Festive string lights
+- Moonlight simulation
+
+### Mood, warna, dan efek
+
+- Neutral daylight
+- Cool daylight
+- Warm golden light
+- Blue-hour cool tones
+- Mixed warm-cool lighting
+- Teal-and-orange cinematic
+- Red monochromatic light
+- Blue monochromatic light
+- Pink-magenta light
+- Green fluorescent cast
+- Sodium-vapor orange streetlight
+- High-key bright lighting
+- Low-key dramatic lighting
+- Chiaroscuro
+- High contrast hard shadows
+- Low contrast soft shadows
+- Silhouette
+- Partial silhouette
+- Halo backlight
+- Sun flare
+- Lens flare anamorphic
+- Light leak analog
+- Prism rainbow refraction
+- Disco-ball reflections
+- Venetian blind shadows
+- Patterned gobo shadows
+- Reflected water ripples
+- Wet-street reflections
+- Fog/haze volumetric beams
+- Steam/bathroom haze
+- Rain illuminated by flash
+- Snow illuminated by flash
+- Slow-shutter light trails
+- Rear-curtain sync motion trail
+- Direct-flash nightlife aesthetic
+- Disposable-camera flash aesthetic
+- Soft cinematic motivated light
+- Natural available-light realism
+- Minimal HDR smartphone look
+- Neutral iPhone RAW look
+
+## 8. Inspirasi outfit
+
+### Casual sehari-hari
+
+- Fitted baby tee + straight jeans
+- Oversized tee + biker shorts
+- Graphic tee + denim shorts
+- Ribbed tank top + baggy jeans
+- Crop tank + cargo pants
+- Long-sleeve fitted tee + jeans
+- Henley top + relaxed trousers
+- Polo knit + jeans
+- Hoodie + shorts
+- Zip hoodie + tank + joggers
+- Crewneck sweatshirt + pleated skirt
+- Cardigan + camisole + jeans
+- Denim jacket + white tee + trousers
+- Flannel overshirt + tank + jeans
+- Varsity jacket + mini skirt
+- Bomber jacket + cargo pants
+- Windbreaker + track pants
+- Leather jacket + basic tee + jeans
+- Trench coat + knit + trousers
+- Monochrome neutral basics
+
+### Korean-inspired
+
+- Pastel cardigan + pleated mini skirt
+- Oversized knit + tennis skirt
+- Cropped knit + high-waist jeans
+- Oxford shirt + sweater vest + skirt
+- Blazer oversized + mini dress
+- Tweed jacket + mini skirt
+- Sailor-collar blouse + skirt
+- Peter Pan collar blouse + jeans
+- Knit polo + tailored shorts
+- Long coat + turtleneck + skirt
+- Minimal cream knit set
+- Preppy campus uniform-inspired look
+- Soft-girl blouse + ribbon + skirt
+- Idol airport-fashion look
+
+### Streetwear dan Y2K
+
+- Baby tee + low-rise cargo pants
+- Halter top + parachute pants
+- Tube top + baggy jeans
+- Cropped jersey + denim mini
+- Oversized football jersey + boots
+- Racing jacket + mini skirt
+- Track jacket + wide-leg pants
+- Mesh long sleeve + bralette layer + cargo
+- Denim-on-denim set
+- Cargo mini skirt + fitted top
+- Graphic crop tee + arm warmers
+- Metallic top + black trousers
+- Corset-style top + baggy jeans
+- Bandana top + denim
+- Bolero + camisole + mini skirt
+- Layered tank tops + cargo pants
+- Platform sneakers + leg warmers styling
+
+### Feminine, date, dan party
+
+- Floral sundress
+- Slip dress
+- Satin midi dress
+- Bodycon midi dress
+- Little black dress
+- Ruched mini dress
+- Off-shoulder dress
+- Puff-sleeve mini dress
+- Wrap dress
+- A-line mini dress
+- Corset dress
+- Backless dress
+- Halter-neck dress
+- Sequin party dress
+- Velvet evening dress
+- Cutout dress secukupnya
+- Bustier top + tailored trousers
+- Satin camisole + midi skirt
+- Lace blouse + mini skirt
+- One-shoulder top + wide-leg pants
+- Tube top + blazer + trousers
+- Ruffled blouse + skirt
+- Co-ord crop top + skirt
+
+### Smart casual, kampus, dan kerja
+
+- Button-up shirt + tailored trousers
+- White blouse + pencil skirt
+- Knit top + wide-leg trousers
+- Blazer + tank + jeans
+- Blazer + shorts set
+- Vest suit + trousers
+- Turtleneck + blazer + trousers
+- Cardigan + midi skirt
+- Polo shirt + chinos
+- Oxford shirt + pleated trousers
+- Sweater vest + shirt + skirt
+- Midi dress + cropped blazer
+- Utility shirt + straight pants
+- Monochrome officewear
+- Creative-studio outfit: graphic tee + blazer
+- Campus crewneck + jeans + tote
+- Lab/practicum uniform
+- Teknik/workwear coverall
+- Safety vest + work shirt + cargo pants
+
+### Homewear dan sleepwear
+
+- Oversized sleep tee
+- Cotton tank + lounge shorts
+- Ribbed crop tank + cotton shorts
+- Camisole + pajama shorts
+- Satin pajama set
+- Satin shirt + matching shorts
+- Cotton button-up pajama set
+- Knit lounge set
+- Soft cardigan + lounge dress
+- Bathrobe
+- Waffle robe
+- Cozy hoodie + pajama shorts
+- Bralette layered under open pajama shirt
+- House dress / daster modern
+- Fuzzy socks + oversized knit
+
+### Active, sporty, dan outdoor
+
+- Sports bra + high-waist leggings
+- Fitted gym tee + leggings
+- Tennis top + tennis skirt
+- Cycling jersey + cycling shorts
+- Running tank + running shorts
+- Yoga set
+- Pilates unitard + cover-up
+- Football/futsal jersey + shorts
+- Basketball jersey + biker shorts
+- Varsity athletic set
+- Track suit
+- Hiking top + cargo hiking pants
+- Puffer jacket + thermal leggings
+- Rash guard + board shorts
+- Windbreaker + trail shorts
+- Utility vest + outdoor trousers
+
+### Pantai dan liburan
+
+- Linen shirt + shorts
+- Crochet top + linen pants
+- Sundress + straw hat
+- Sarong + coordinated top
+- Resort co-ord set
+- Tropical-print dress
+- White maxi dress
+- Kaftan
+- Swimwear dengan linen cover-up
+- One-piece swimsuit + oversized shirt
+- Bikini + sarong untuk konteks pantai dewasa
+- Halter top + flowy maxi skirt
+- Tube top + loose resort pants
+- Denim shorts + bikini-top layering
+- Beach kimono
+
+### Formal, tradisional, dan acara
+
+- Evening gown
+- Satin gown
+- Mermaid gown
+- Tulle gown
+- Cocktail dress
+- Power suit
+- Tuxedo-inspired suit
+- Kebaya modern
+- Kebaya klasik
+- Kebaya kutubaru
+- Kebaya encim
+- Batik dress
+- Batik blouse + skirt
+- Kain lilit + modern top
+- Baju kurung
+- Hanbok-inspired styling
+- Cheongsam/qipao-inspired dress
+- Saree-inspired draping
+- Graduation gown
+
+### Aesthetic dan konsep
+
+- Minimalist all-white
+- All-black monochrome
+- Earth-tone linen
+- Pastel soft-girl
+- Coquette ribbons and lace
+- Balletcore
+- Cottagecore
+- Dark academia
+- Light academia
+- Old money
+- Quiet luxury
+- Clean girl
+- Mob wife aesthetic
+- Grunge
+- Soft grunge
+- Punk
+- Goth
+- Cyberpunk
+- Techwear
+- Gorpcore
+- Normcore
+- Indie sleaze
+- Bohemian
+- Western/cowgirl
+- Retro 1950s
+- Mod 1960s
+- Disco 1970s
+- Aerobics 1980s
+- Grunge 1990s
+- Y2K 2000s
+- Futuristic metallic
+- Fairy/fantasy styling
+- Angelic white styling
+- Noir femme-fatale styling
+
+### Detail styling untuk memperkaya outfit
+
+- Statement earrings
+- Layered necklaces
+- Choker
+- Silk scarf
+- Baseball cap
+- Beanie
+- Bucket hat
+- Beret
+- Straw hat
+- Sunglasses
+- Clear-frame glasses
+- Shoulder bag
+- Mini handbag
+- Tote bag
+- Crossbody bag
+- Belt sebagai focal point
+- Waist chain
+- Layered socks
+- Leg warmers
+- Sneakers
+- Loafers
+- Mary Janes
+- Ballet flats
+- Ankle boots
+- Knee-high boots
+- Heels
+- Sandals
+- Mix tekstur leather, knit, satin, denim, lace
+- Tonal layering satu keluarga warna
+- Complementary color blocking
+- Outfit senada dengan lokasi
+- Outfit kontras dengan background
+
+## Formula kombinasi cepat
+
+Gunakan struktur berikut:
+
+`[jenis foto] + [angle] + [pose tubuh/tangan] + [ekspresi & arah pandangan] + [framing/rasio] + [lokasi] + [waktu/cahaya] + [outfit] + [karakter hasil foto]`
+
+Contoh:
+
+> Candid timer shot, eye-level three-quarter 45°, sedang mengikat rambut dengan berat badan bertumpu pada satu kaki, duck face halus sambil melirik kamera, wide full-body portrait 9:16 dengan negative space di kanan, rooftop kost, blue hour setelah sunset dengan soft cool ambient light dan sedikit rim light, ribbed crop tank sage + cotton shorts cream, neutral iPhone RAW look, realistic skin texture, minimal HDR.
+
+## Prinsip agar kombinasi tetap realistis
+
+- Cocokkan sumber cahaya dengan lokasi dan jam; cahaya matahari keras tidak masuk akal untuk kamar tanpa jendela pada tengah malam.
+- Pastikan tangan memiliki aktivitas yang jelas dan tidak menumpuk terlalu banyak gesture dalam satu pose.
+- Untuk outfit full-body, pilih framing minimal knee-up atau full-body.
+- Untuk beauty/makeup, gunakan headshot sampai chest-up agar detail terbaca.
+- Gunakan wide atau ultrawide bila lingkungan merupakan bagian penting dari cerita.
+- Direct flash cocok untuk nightlife, party, disposable camera, dan candid snapshot.
+- Cahaya lembut dari jendela cocok untuk PAP natural, skincare, homewear, dan portrait intim.
+- Lokasi sebaiknya mendukung outfit: industrial untuk edgy, alam/pastel untuk lembut, interior minimal untuk outfit yang kompleks.
+- Satu foto idealnya punya satu aksi utama, satu ekspresi utama, dan satu arah pandangan.
+
+## 9. Bank ide PAP ke pacar
+
+PAP ke pacar adalah foto personal yang terasa dikirim langsung dalam percakapan. Hasil terbaik biasanya tidak terlalu sempurna: framing sedikit spontan, ekspresi terasa khusus untuk penerima, serta aktivitas, pakaian, cahaya, dan jam saling menyambung.
+
+### Tujuan dan konteks pengiriman
+
+- PAP good morning baru bangun
+- PAP memastikan sudah bangun
+- PAP sebelum mandi
+- PAP sesudah mandi
+- PAP skincare pagi
+- PAP siap-siap kuliah
+- PAP siap-siap kerja
+- PAP outfit check sebelum berangkat
+- PAP menunggu kendaraan
+- PAP sudah sampai kampus
+- PAP sudah sampai kantor
+- PAP sedang istirahat
+- PAP makan siang
+- PAP sedang belajar
+- PAP sedang mengerjakan tugas
+- PAP sedang meeting online
+- PAP sedang bosan
+- PAP sedang capek
+- PAP sedang mengantuk
+- PAP sedang sakit ringan dan ingin diperhatikan
+- PAP ingin disemangati
+- PAP ingin menyemangati pacar
+- PAP kangen
+- PAP balasan setelah pacar kirim foto
+- PAP memastikan keadaan aman
+- PAP mengabari lokasi
+- PAP menunjukkan cuaca
+- PAP menunjukkan makanan
+- PAP menunjukkan minuman
+- PAP menunjukkan hadiah dari pacar
+- PAP menunjukkan barang baru
+- PAP meminta pendapat outfit
+- PAP meminta pendapat rambut
+- PAP meminta pendapat makeup
+- PAP meminta pendapat kacamata
+- PAP menunjukkan kuku baru
+- PAP menunjukkan hasil belanja
+- PAP menunjukkan kamar yang baru dirapikan
+- PAP menunjukkan meja kerja yang berantakan
+- PAP memberi teaser kegiatan berikutnya
+- PAP countdown sebelum bertemu
+- PAP dalam perjalanan bertemu
+- PAP sesudah pulang dari date
+- PAP terima kasih setelah date
+- PAP good night
+- PAP sebelum tidur
+- PAP tengah malam karena belum bisa tidur
+- PAP baru terbangun
+- PAP random tanpa diminta
+- PAP attendance/presensi hubungan
+- PAP hourly check-in
+- PAP daily photo dump
+- PAP “coba tebak aku lagi di mana”
+- PAP “pilihin yang mana” dengan dua outfit
+- PAP “aku pakai pemberian kamu”
+- PAP “ini khusus buat kamu”
+- PAP “wish you were here”
+- PAP “lihat aku hari ini”
+
+### Tingkat spontanitas dan rasa foto
+
+- Sangat candid, seolah foto terkirim tanpa dipilih lama
+- Candid terarah dengan pose ringan
+- Casual selfie sehari-hari
+- Deliberately cute selfie
+- Girlfriend/boyfriend material
+- Domestic intimacy yang aman dan natural
+- Soft romantic check-in
+- Playful teasing yang tidak eksplisit
+- Clingy/manja check-in
+- Reassuring and comforting
+- Proud outfit reveal
+- Sleepy vulnerable snapshot
+- Chaotic funny snapshot
+- Awkward but endearing selfie
+- Polished date-ready portrait
+- Private photobooth vibe
+- Vacation postcard khusus pacar
+- “Just for you” direct-eye-contact portrait
+- Photo-dump documentary
+- Real-time proof-of-life snapshot
+- Cinematic long-distance relationship still
+- Nostalgic memory-photo aesthetic
+
+### Aktivitas PAP di kamar atau kos
+
+- Baru membuka mata di kasur
+- Duduk di sisi kasur sambil merapikan rambut
+- Rebahan memeluk bantal
+- Rebahan sambil scroll chat pacar
+- Menutup setengah wajah dengan selimut
+- Menarik selimut sampai dagu
+- Duduk bersila di kasur
+- Menyender di headboard
+- Merapikan sprei
+- Memilih pakaian di depan lemari
+- Memegang dua pilihan outfit
+- Memakai aksesori di depan cermin
+- Menyisir rambut
+- Mengikat rambut
+- Mengeringkan rambut dengan handuk
+- Mengeringkan rambut memakai hair dryer
+- Memakai skincare di depan vanity
+- Memakai lip balm
+- Menyemprot parfum
+- Menata meja belajar
+- Belajar dengan laptop dan catatan
+- Menulis jurnal
+- Membaca buku
+- Menonton serial
+- Bermain game
+- Mendengarkan musik dengan headphone
+- Video call setup
+- Makan camilan di kasur
+- Minum matcha atau kopi
+- Membuka paket
+- Memperlihatkan hadiah
+- Merapikan kamar
+- Menyapu atau mengepel
+- Melipat pakaian
+- Menyiapkan laundry
+- Menyiram tanaman kamar
+- Menyalakan lampu tidur
+- Menutup tirai sebelum tidur
+- Mematikan laptop setelah tugas selesai
+- Menguap sebelum tidur
+- Sleep mask di atas kepala
+- Memeluk boneka pemberian pacar
+
+### Aktivitas PAP di dapur dan ruang bersama
+
+- Menyiapkan sarapan
+- Membuat kopi
+- Membuat matcha
+- Menuang susu
+- Mengaduk minuman
+- Memasak mie
+- Menggoreng telur
+- Memotong buah
+- Mencicipi masakan
+- Memegang sendok kayu sambil tersenyum
+- Menunggu air mendidih
+- Membuka kulkas
+- Foto dari dalam kulkas
+- Duduk di kitchen counter
+- Makan di meja
+- Menunjukkan bekal
+- Menunjukkan makanan kiriman pacar
+- Mencuci piring
+- Mengelap meja
+- Membawa nampan makanan
+- Membuat dua porsi sambil bilang satu untuk pacar
+- Duduk di sofa menunggu pesanan datang
+- Membuka pintu menerima delivery
+- Menonton TV dari sofa
+- Meringkuk dengan selimut di sofa
+- Bermain dengan hewan peliharaan
+
+### Aktivitas PAP kuliah, kerja, dan perjalanan
+
+- Selfie sebelum masuk kelas
+- Selfie di bangku kelas kosong
+- Foto laptop, catatan, dan wajah dalam satu frame
+- PAP saat dosen belum datang
+- PAP saat jeda kelas
+- PAP di perpustakaan
+- PAP di laboratorium
+- PAP di studio desain
+- PAP di workshop/praktikum
+- PAP mengenakan seragam praktik
+- PAP memegang buku atau modul
+- PAP selesai presentasi
+- PAP setelah ujian
+- PAP lembur mengerjakan tugas
+- PAP meja kerja
+- PAP di lift kantor
+- PAP di pantry
+- PAP saat coffee break
+- PAP selesai shift
+- PAP kartu identitas dan outfit kerja
+- PAP menunggu bus atau kereta
+- PAP di dalam kendaraan
+- PAP dari kursi penumpang
+- PAP melalui cermin kendaraan
+- PAP memakai helm sebelum berangkat
+- PAP baru melepas helm dengan rambut sedikit berantakan
+- PAP di stasiun atau bandara
+- PAP membawa koper
+- PAP jendela pesawat atau kereta
+- PAP sudah sampai tujuan
+
+### Aktivitas PAP saat date dan jalan-jalan
+
+- Outfit reveal sebelum berangkat
+- Selfie di depan tempat janjian
+- Menunggu pacar di café
+- Memegang kursi kosong di seberang
+- Menunjukkan dua gelas minuman
+- Memotret makanan sebelum dimakan
+- Candid tertawa saat date
+- Mirror selfie di lift
+- Selfie di photobooth
+- Selfie di bioskop sebelum film mulai
+- PAP di toko buku
+- PAP mencoba aksesori di toko
+- PAP fitting-room outfit
+- PAP jalan sore
+- PAP sunset
+- PAP di pantai
+- PAP rambut tertiup angin
+- PAP di tempat wisata
+- PAP di hotel saat liburan
+- PAP balkon dengan pemandangan
+- PAP souvenir untuk pacar
+- PAP perjalanan pulang
+- PAP kaki pegal setelah jalan
+- PAP makeup mulai pudar setelah date
+- PAP sudah berganti homewear setelah pulang
+- PAP menyimpan tiket atau memorabilia date
+
+### Mood dan pesan emosional
+
+- Ceria karena dapat chat dari pacar
+- Tersenyum malu setelah dipuji
+- Kangen dan sedikit pout
+- Manja meminta ditemani
+- Lelah tetapi tetap mengabari
+- Bangga menunjukkan pencapaian
+- Gugup sebelum presentasi
+- Lega sesudah tugas selesai
+- Kesal ringan tetapi masih sayang
+- Side-eye bercanda
+- Pura-pura ngambek
+- Minta dibujuk
+- Minta dipuji
+- Minta diyakinkan
+- Menghibur pacar yang capek
+- Mengirim virtual hug
+- Mengirim virtual kiss yang non-eksplisit
+- Merayakan anniversary
+- Merayakan kabar baik
+- Merindukan pertemuan berikutnya
+- Tenang setelah mendengar suara pacar
+- Mengantuk sambil menunggu balasan
+- Khawatir dan sedang mengecek keadaan pacar
+- Sedih lembut tanpa dramatisasi berlebihan
+- Tertawa karena inside joke
+- Bangga memakai barang pemberian pacar
+
+### Pose selfie khusus PAP
+
+- Wajah dekat kamera dengan senyum kecil
+- Kamera sedikit di atas mata
+- Kamera sejajar mata dan tatapan langsung
+- Kepala sedikit miring
+- Pipi menempel bantal
+- Dagu di telapak tangan
+- Telapak tangan di pipi
+- Finger heart dekat pipi
+- Peace sign dekat mata
+- Menutup satu mata dengan tangan
+- Menutup mulut saat tertawa
+- Pout tipis
+- Duck face halus
+- Meniup kiss secara playful
+- Hidung sedikit scrunch
+- Pipi dikembungkan
+- Menunjuk tulisan atau benda di belakang
+- Memegang minuman dekat wajah
+- Memegang makanan dekat kamera
+- Memegang hadiah dekat dada
+- Memegang ujung lengan sweater
+- Menarik hoodie sampai dekat pipi
+- Menutup sebagian wajah dengan selimut
+- Mengibaskan rambut dengan tangan bebas
+- Menyelipkan rambut ke telinga
+- Mengangkat kacamata ke atas kepala
+- Melihat pantulan layar, bukan lensa
+- Melirik lensa dari samping
+- Mata tertutup sambil tersenyum
+- Selfie sambil rebahan telentang
+- Selfie sambil rebahan menyamping
+- Selfie sambil duduk bersila
+- Selfie wide 0.5x memperlihatkan kamar
+- Selfie dengan kaki atau outfit masuk frame
+- Selfie dari bawah dagu secara sengaja untuk komedi
+- Selfie blur karena sedang tertawa
+- Selfie dua frame: normal lalu lucu
+- Selfie tiga frame: cute, pout, laugh
+
+### Pose mirror selfie khusus PAP
+
+- Berdiri 45° dan memegang ponsel setinggi wajah
+- Ponsel sedikit menutupi wajah
+- Wajah tetap terlihat penuh di samping ponsel
+- Satu tangan di saku
+- Satu tangan merapikan rambut
+- Satu tangan memegang hem outer
+- Satu kaki maju
+- Kaki menyilang santai
+- Berat badan pada satu kaki
+- Menoleh ke samping
+- Melihat layar ponsel
+- Melihat pantulan mata sendiri
+- Duduk di lantai depan cermin
+- Duduk di kursi depan cermin
+- Berjongkok di depan cermin
+- Mirror selfie dari belakang dengan kepala menoleh
+- Mirror selfie outfit detail
+- Mirror selfie full-body simetris
+- Mirror selfie ultrawide dengan ruang terlihat
+- Mirror selfie low angle untuk sepatu dan outfit
+- Mirror selfie lift
+- Mirror selfie fitting room
+- Mirror selfie kamar mandi
+- Mirror selfie cermin kecil dengan crop kreatif
+- Flash mirror selfie malam hari
+- Mirror selfie sedikit berkabut setelah mandi
+
+### Pose timer atau difotoin orang lain
+
+- Berjalan menuju kamera sambil tersenyum
+- Menoleh seolah baru dipanggil pacar
+- Duduk menunggu sambil melihat ponsel
+- Mengikat rambut
+- Memakai sepatu
+- Mengambil minuman
+- Membuka tirai
+- Berdiri di balkon
+- Bersandar di meja
+- Rebahan sambil membaca chat
+- Candid tertawa ke arah luar frame
+- Tangan di belakang tubuh dan tubuh condong sedikit
+- Berputar ringan agar pakaian bergerak
+- Membawa bunga atau hadiah
+- Melambai dari jauh
+- Membuat finger heart ke kamera
+- Menunjukkan pemandangan di belakang
+- Berjalan menjauh lalu menoleh
+- Duduk di sisi ranjang dengan ruang kosong di sebelah
+- Menyisakan kursi kosong sebagai simbol LDR
+
+### Framing PAP
+
+- Tight face selfie untuk ekspresi
+- Face and shoulders untuk chat cepat
+- Upper chest-to-head untuk outfit bagian atas
+- Waist-up untuk aktivitas tangan
+- Hip-up untuk outfit check
+- Knee-up untuk kampus atau date look
+- Full-body untuk OOTD
+- Wide selfie dengan kamar terlihat
+- Ultrawide environmental selfie
+- Half-face playful crop
+- Forehead-cropped casual selfie
+- Loose crop dengan banyak headroom
+- Off-center selfie dengan copy space untuk teks
+- Ponsel dan pantulan sama-sama terlihat
+- Reflection-only framing
+- Frame dari balik selimut
+- Frame dari ambang pintu
+- Frame dari dalam lemari
+- Frame dari dalam kulkas
+- Frame melalui tanaman atau foreground
+- POV tangan memegang foto/hadiah
+- Detail tangan, kuku, cincin, atau gelang
+- Detail rambut baru
+- Detail sepatu dan bagian bawah outfit
+- Flat lay outfit sebelum dipakai
+- Dua foto before/after siap-siap
+- Tiga foto vertical collage beda ekspresi
+- Empat panel morning-to-night
+- Photo-dump enam sampai sembilan frame
+
+### Lokasi yang terasa personal untuk PAP
+
+- Sisi kasur
+- Headboard
+- Depan meja belajar
+- Kursi kerja
+- Sudut kamar favorit
+- Depan lemari terbuka
+- Full-length mirror
+- Vanity mirror
+- Dekat jendela kamar
+- Balkon kos
+- Dapur kecil kos
+- Pantry bersama
+- Sofa ruang bersama
+- Lorong kos
+- Tangga kos
+- Rooftop kos
+- Area laundry
+- Lift apartemen
+- Parkiran sebelum berangkat
+- Halte rutin
+- Kursi favorit di café
+- Meja perpustakaan
+- Sudut kelas
+- Toilet kampus yang bersih
+- Pantry kantor
+- Meja kerja
+- Dalam kendaraan saat berhenti
+- Kursi penumpang
+- Tempat date langganan
+- Tempat pertama kali bertemu
+
+### Outfit PAP berdasarkan momen
+
+- Sleep tee longgar untuk baru bangun
+- Satin pajama set untuk good night
+- Cotton pajama set untuk domestic morning
+- Ribbed tank + lounge shorts untuk santai
+- Oversized hoodie + shorts untuk malam dingin
+- Bathrobe untuk selesai mandi tanpa eksplisit
+- Basic baby tee + jeans untuk aktivitas harian
+- Crop tee + high-waist pants untuk OOTD casual
+- Cardigan + camisole untuk café
+- Crewneck + pleated skirt untuk kampus
+- Button-up shirt + trousers untuk kerja
+- Blazer + inner top untuk presentasi
+- Praktikum/workwear uniform
+- Sports set untuk gym
+- Tennis-inspired outfit untuk aktivitas sporty
+- Sundress untuk date siang
+- Little black dress untuk dinner date
+- Knit dress untuk date santai
+- Linen shirt + shorts untuk liburan
+- Beach cover-up untuk pantai
+- Matching set hadiah dari pacar
+- Kaos milik pacar sebagai oversized sleep tee
+- Aksesori pemberian pacar sebagai focal point
+- Warna outfit favorit pacar
+- Outfit yang sama dari foto anniversary lama
+
+### Properti yang memperkuat cerita
+
+- Ponsel dengan chat terbuka tanpa data sensitif
+- Boneka pemberian pacar
+- Bunga
+- Surat tulisan tangan
+- Foto polaroid pasangan
+- Kalung atau gelang pemberian
+- Hoodie milik pacar
+- Mug pasangan
+- Dua gelas minuman
+- Kursi kosong
+- Bantal kosong di sebelah
+- Tiket perjalanan
+- Tiket bioskop
+- Struk atau memorabilia date
+- Buku yang direkomendasikan pacar
+- Makanan kiriman pacar
+- Paket baru datang
+- Payung saat hujan
+- Headphone saat mendengarkan playlist bersama
+- Laptop saat video call
+- Kalender countdown
+- Sticky note bertuliskan pesan singkat
+- Bunga kering anniversary
+- Koper untuk perjalanan bertemu
+
+### Gesture romantis non-eksplisit
+
+- Finger heart
+- Membentuk hati dengan dua tangan
+- Blow kiss
+- Memeluk boneka sebagai pengganti pacar
+- Memeluk bantal kosong
+- Menunjuk kursi kosong di samping
+- Menepuk tempat kosong di kasur secara playful
+- Menempelkan foto pasangan ke pipi
+- Mencium hadiah atau surat
+- Menunjukkan gelang pasangan
+- Menulis inisial di kaca berembun
+- Mengangkat dua cangkir
+- Melambaikan tangan seolah menyambut
+- Open-arm virtual hug
+- Menaruh tangan di dada sambil tersenyum
+- Menyandarkan kepala ke bahu kosong secara simbolis
+
+### Angle kamera PAP yang masuk akal
+
+- Arm's-length eye-level selfie
+- Slight high-angle selfie 10–20°
+- Top-down selfie 30–45° saat rebahan
+- Side selfie dari tangan kanan
+- Side selfie dari tangan kiri
+- Low chest-level selfie untuk outfit
+- Ultrawide arm's-length selfie
+- Ponsel disandarkan di meja setinggi dada
+- Timer dari rak buku
+- Timer dari meja rendah
+- Timer dari ujung kasur
+- Timer dari meja samping tempat tidur
+- Timer dari ambang jendela
+- Timer dari kitchen counter
+- Timer dari lantai untuk full-body
+- Mirror view sejajar mata
+- Mirror view setinggi dada
+- Mirror low angle
+- Over-the-shoulder melalui cermin
+- POV pacar dari kursi seberang
+- POV pacar dari sisi ranjang
+- POV video-call screenshot
+- Webcam/laptop angle
+- Camera peeking from doorway
+- Camera inside wardrobe
+- Camera inside refrigerator
+- Passenger-seat angle
+- Back-seat candid angle
+
+### Jarak dan pilihan lensa PAP
+
+- 0.5x ultrawide untuk kamar dan full-body dekat
+- 0.5x dengan distorsi tepi yang disengaja
+- 1x kamera utama untuk hasil natural
+- 1x kamera depan untuk selfie autentik
+- 2x crop untuk portrait lebih rapat
+- 3x telephoto untuk candid dari jauh
+- 24 mm equivalent environmental selfie
+- 28 mm equivalent casual snapshot
+- 35 mm equivalent lifestyle portrait
+- 50 mm equivalent natural half-body
+- 70–85 mm equivalent flattering portrait
+- Macro mode untuk kuku, aksesori, atau detail hadiah
+- Close-focus wide untuk makanan dan wajah dalam satu frame
+
+### Fokus dan depth of field
+
+- Seluruh frame tajam seperti smartphone standar
+- Face-detection focus pada mata terdekat
+- Eye autofocus
+- Tap focus pada wajah
+- Tap focus pada hadiah di foreground
+- Fokus pada pantulan, foreground lembut
+- Fokus pada mata, background natural blur
+- Portrait-mode blur ringan
+- Portrait-mode blur sedang
+- Optical shallow depth of field
+- Deep focus untuk menunjukkan kamar
+- Rack-focus aesthetic antara objek dan wajah
+- Slight missed focus untuk candid autentik
+- Focus breathing / autofocus hunting frame
+- Foreground blur dari jari, kain, atau tanaman
+- Bokeh lampu kota
+- Bokeh fairy lights
+- Busy background tetap terbaca untuk dokumenter
+
+### Exposure dan dynamic range
+
+- Auto exposure smartphone natural
+- Exposure sedikit gelap -0.3 EV
+- Moody underexposure -0.7 EV
+- Bright airy exposure +0.3 EV
+- Highlight-protected exposure
+- Skin-priority exposure
+- Window highlight sedikit blown-out
+- Lampu kamar sedikit overexposed secara realistis
+- Shadow detail tetap natural
+- High dynamic range ringan
+- Minimal HDR
+- HDR smartphone khas tapi tidak berlebihan
+- Silhouette exposure untuk sunset
+- Flash-balanced exposure
+- Night-mode lifted shadows
+- High-key clean exposure
+- Low-key intimate exposure
+
+### White balance dan warna
+
+- Neutral white balance
+- Cool-neutral smartphone tone
+- Daylight white balance
+- Cloudy white balance hangat ringan
+- Tungsten indoor warmth
+- Fluorescent cool-green cast realistis
+- Mixed window and lamp color
+- Blue-hour cool cast
+- Golden-hour warm skin tone
+- Night-city cyan-magenta mix
+- Direct-flash neutral skin tone
+- Slight faded film colors
+- Muted pastel palette
+- Rich but realistic colors
+- Low saturation documentary look
+- Black-and-white high contrast
+- Black-and-white soft gray
+- Sepia nostalgia ringan
+- Teal shadows and warm highlights secara halus
+
+### Efek kamera smartphone natural
+
+- Neutral iPhone RAW look
+- Android flagship HDR look
+- Front-camera softness ringan
+- Rear-camera crisp detail
+- Slight smartphone sharpening
+- Minimal computational sharpening
+- Natural skin texture dan pori
+- Slight sensor grain
+- Fine luminance noise
+- Low-light chroma noise ringan
+- Night-mode multi-frame softness
+- Slight motion blur pada tangan
+- Tiny camera shake
+- Rolling-shutter skew ringan saat bergerak
+- Lens smudge glow halus
+- Fingerprint haze pada lensa
+- Slight edge softness
+- Ultrawide edge stretching
+- Ultrawide barrel distortion
+- Front-camera facial perspective distortion ringan
+- Perspective elongation pada kaki dengan low ultrawide
+- Digital zoom softness
+- Compression artifacts ringan
+- HEIC smartphone color rendering
+- Auto white-balance inconsistency natural
+- Slight highlight clipping
+- Shadow noise
+- Local HDR halo sangat tipis
+- Portrait-mode hair-edge imperfection ringan
+- Portrait-mode missed blur di sela tangan
+- Screen-reflection catchlight
+- Tiny lens flare dari lampu kamar
+- Ghost reflection dari sumber cahaya
+
+### Efek flash
+
+- Direct on-camera flash
+- Harsh direct flash dengan shadow tegas
+- Disposable-camera flash
+- Point-and-shoot flash
+- Flash plus ambient city light
+- Flash dengan background sedikit gelap
+- Flash reflection di cermin
+- Flash bounce dari ceiling
+- Soft fill flash
+- Slow-sync flash
+- Rear-curtain flash motion trail
+- Red-eye effect ringan untuk snapshot autentik
+- Flash hotspot pada kulit secara terkendali
+- Reflective sparkle pada aksesori
+- Flash spill pada dinding
+- Uneven flash falloff natural
+
+### Efek gerak dan shutter
+
+- Freeze-frame tajam
+- Slight hand motion blur
+- Hair motion blur
+- Walking motion blur
+- Laughing camera shake
+- Intentional blur portrait
+- Slow-shutter dreamy blur
+- Panning blur
+- Subject sharp dengan background bergerak
+- Long-exposure light trails
+- Flash-frozen subject dengan ambient trail
+- Accidental blurry first frame
+- Burst-sequence contact sheet
+- Live-photo mid-motion frame
+- Frame grabbed from video
+
+### Efek optik dan atmosfer
+
+- Soft lens flare
+- Sun flare
+- Starburst dari lampu
+- Diffusion filter ringan
+- Black Pro-Mist-style halation
+- Soft-focus glow
+- Bloom pada highlight
+- Prism rainbow
+- Window reflection overlay
+- Mirror double reflection
+- Raindrops pada kaca
+- Condensation pada cermin
+- Steam haze
+- Bathroom mirror fog
+- Volumetric window beam
+- Dust particles dalam cahaya
+- Wet-street reflection
+- Neon reflection pada kulit
+- Water-ripple reflection
+- Dappled leaf shadows
+- Venetian-blind shadows
+- Projector texture
+- Fairy-light bokeh
+- Heart-shaped bokeh secara stylized
+
+### Efek analog dan nostalgia
+
+- 35 mm consumer film look
+- Disposable camera look
+- Instant-film/Polaroid look
+- Point-and-shoot digicam 2000s
+- CCD compact-camera colors
+- Camcorder still frame
+- MiniDV timestamp aesthetic
+- VHS frame aesthetic
+- Film grain halus
+- Film grain kasar
+- Warm film cast
+- Cool expired-film cast
+- Light leak merah/oranye
+- Film-burn edge
+- Dust and hair scan artifacts
+- Slight underexposed film shadows
+- Overexposed film highlights
+- Halation around lamps
+- Vignette natural
+- Date stamp
+- Timestamp overlay
+- Rounded photo border
+- Polaroid white border dengan catatan tangan
+- Contact-sheet numbering
+- Faded printed-photo texture
+- Creased-photo texture
+
+### Efek digital, chat, dan sosial media
+
+- Screenshot video call
+- Incoming-call interface aesthetic tanpa data pribadi
+- Chat-camera preview aesthetic
+- Story-style vertical framing
+- Timestamp kecil
+- Location sticker-style graphic
+- Song/playlist overlay
+- Weather overlay
+- Battery-low candid joke
+- Three-photo collage
+- Photo booth strip
+- Split screen before/after
+- Picture-in-picture call frame
+- Pixelated early-webcam look
+- Low-bitrate video-call artifacts
+- Screen-door moiré
+- Screenshot compression
+- JPEG recompression
+- Slight upload blur
+- Cropped notification-bar aesthetic tanpa informasi sensitif
+- Handwritten doodle hearts
+- Small caption at bottom
+- Calendar-countdown overlay
+
+### Kamera dan karakter perangkat
+
+- Modern flagship rear camera
+- Modern flagship front camera
+- Mid-range Android front camera
+- Older smartphone camera
+- Compact digital camera
+- Disposable film camera
+- 35 mm film camera
+- Instant camera
+- Webcam laptop
+- Action camera ultrawide
+- Mirrorless camera dengan prime lens
+- DSLR portrait look
+- Camcorder
+- CCTV-inspired still
+- Photobooth camera
+- Dashcam/passenger camera aesthetic
+
+### Variasi cuaca dan lingkungan
+
+- Hujan pagi di balik jendela
+- Hujan malam dengan lampu kota
+- Mendung lembut
+- Matahari pagi masuk kamar
+- Siang terik dengan bayangan tajam
+- Sore berangin
+- Golden hour
+- Sunset setelah date
+- Blue hour perjalanan pulang
+- Malam berkabut
+- Udara dingin dengan sweater
+- Hari panas dengan rambut diikat
+- Kamar gelap dengan lampu meja
+- Mati lampu dengan flashlight/phone light
+- Jalan basah setelah hujan
+
+### Kontinuitas rangkaian PAP
+
+- Bangun tidur: rambut berantakan, sleepwear, cahaya pagi
+- Sebelum mandi: masih sleepwear dan kamar sama
+- Sesudah mandi: rambut lembap, robe atau homewear bersih
+- Siap berangkat: outfit lengkap dan pencahayaan lebih terang
+- Perjalanan: outfit tetap sama, rambut berubah wajar karena helm/angin
+- Sampai lokasi: tas dan aksesori tetap konsisten
+- Istirahat siang: makeup dan rambut sedikit lebih lived-in
+- Pulang: cahaya sore/malam dan ekspresi lebih lelah
+- Sesudah ganti baju: homewear baru, lokasi kembali ke kamar
+- Good night: lampu redup, skincare minimal, rambut dilepas
+- Properti kiriman pacar tetap muncul secara konsisten
+- Cuaca di jendela harus mengikuti waktu sebelumnya
+- Jangan mengganti warna outfit tanpa adegan ganti pakaian
+- Jangan mengubah panjang atau warna rambut antar-foto
+- Pertahankan sisi kamar, tata letak, dan cermin
+- Variasikan angle tanpa menghilangkan identitas lokasi
+- Ekspresi berkembang mengikuti percakapan
+
+### Paket urutan PAP siap pakai
+
+#### Morning girlfriend/boyfriend check-in
+
+1. Tight sleepy selfie dari bantal, cahaya pagi lembut.
+2. Wide 0.5x duduk di sisi kasur sambil merapikan rambut.
+3. Mirror selfie sesudah mandi dengan homewear bersih.
+4. Full-body outfit check sebelum keluar.
+5. Selfie dari kendaraan atau halte sambil bilang sudah berangkat.
+
+#### Campus/work day
+
+1. Outfit check di kamar.
+2. Selfie di lift atau depan gedung.
+3. Desk shot dengan wajah, laptop, dan minuman.
+4. Lunch PAP dengan makanan di foreground.
+5. Tired selfie saat tugas menumpuk.
+6. Golden-hour selfie perjalanan pulang.
+7. Homewear selfie setelah sampai dan membersihkan diri.
+
+#### Date countdown
+
+1. Dua pilihan outfit di depan cermin.
+2. Hair/makeup close-up.
+3. Final full-body reveal.
+4. Waiting-at-the-venue candid.
+5. Food or two-drinks POV.
+6. Laughing direct-flash snapshot.
+7. After-date sleepy selfie dan pesan terima kasih.
+
+#### Long-distance relationship night
+
+1. Lampu kamar redup dan laptop siap video call.
+2. Screenshot-style call frame.
+3. Close-up memeluk boneka atau bantal.
+4. Foto kursi atau sisi ranjang kosong secara simbolis.
+5. Good-night selfie dengan finger heart.
+
+#### Rainy-day check-in
+
+1. Selfie dekat jendela dengan rintik hujan.
+2. Oversized knit/hoodie dan minuman hangat.
+3. Candid membaca atau menonton.
+4. Detail tangan memegang mug.
+5. Night selfie dengan pantulan lampu di kaca basah.
+
+### Template prompt PAP lengkap
+
+`PAP personal untuk pacar, [konteks pengiriman], [jenis pengambilan], [angle dan perangkat], [pose/aktivitas], [ekspresi dan arah pandangan], [framing dan rasio], [lokasi serta detail lingkungan], [waktu dan cuaca], [arah/kualitas/sumber cahaya], [outfit dan styling], [fokus serta depth of field], [exposure dan white balance], [efek kamera], [tingkat spontanitas], realistic skin texture, anatomically natural hands, plausible self-camera placement, consistent identity and continuity.`
+
+Contoh:
+
+> PAP good night khusus pacar, casual front-camera selfie, arm's-length eye level dengan sedikit kemiringan alami, rebahan menyamping sambil memeluk bantal dan membuat finger heart kecil dekat pipi, sleepy gentle smile menatap langsung lensa, chest-to-head portrait 9:16 dengan crop sedikit spontan, kamar kos dengan lampu tidur dan laptop tertutup di belakang, pukul 00.30 WIB, warm bedside practical light bercampur cool light tipis dari jendela, satin pajama shirt warna dusty blue, face-detection focus pada mata, background blur sangat ringan, auto exposure smartphone sedikit gelap, neutral-warm white balance, fine sensor grain, tiny camera shake, mild front-camera softness, minimal HDR, natural skin texture, intimate but non-explicit, believable personal snapshot sent directly in chat.
+
+### Batas kualitas agar PAP tidak terasa seperti photoshoot
+
+- Hindari pose terlalu rumit untuk selfie satu tangan.
+- Bila kedua tangan terlihat aktif, gunakan timer, tripod, atau orang lain sebagai pemotret.
+- Sisakan sedikit ketidaksempurnaan framing, tetapi jangan sampai wajah atau outfit penting terpotong tanpa tujuan.
+- Hindari skin smoothing berlebihan dan tekstur plastik.
+- Gunakan background yang lived-in namun tidak terlalu kacau.
+- Efek kamera cukup satu sampai tiga efek utama dalam satu foto.
+- Distorsi ultrawide harus sesuai posisi subjek di dekat tepi frame.
+- Motion blur harus mengikuti arah gerakan.
+- Pantulan flash hanya muncul pada permukaan reflektif.
+- Efek night mode tidak cocok dengan gerakan cepat karena menghasilkan ghosting.
+- Direct flash biasanya membuat background lebih gelap dan shadow lebih tegas.
+- Depth of field ekstrem tidak lazim pada selfie kamera depan biasa.
+- Jam, cuaca, pakaian, rambut, dan cahaya harus mengikuti cerita sebelumnya.
+- Foto yang dikirim ke pacar sebaiknya terasa punya maksud emosional, bukan sekadar pose acak.
+
+## Sumber riset utama
+
+- Nikon, “Composing Photographs” dan panduan portrait: eksplorasi angle, jarak, negative space, orientasi, pose 45°, crop, serta bounce light.
+- Adobe Photography Basics: rule of thirds, leading lines, framing, fill the frame, golden hour, hard/soft light, dan backlighting.
+- Canon Fashion Photography 101: pemilihan lokasi, background, layering foreground, tight framing, angle tinggi/rendah, dan keselarasan wardrobe dengan latar.
+- University of Hertfordshire, Fashion/Portrait Photography on Location: variasi close-up, full-body, framed, candid, posed, mood board, lokasi, dan styling.
+

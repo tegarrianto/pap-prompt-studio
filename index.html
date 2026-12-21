@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Generator prompt foto dan PAP dengan bank pilihan lengkap, upload referensi, preset, randomizer, dan efek kamera.">
+  <title>PAP Prompt Studio</title>
+  <style>
+    :root{--bg:#09090b;--panel:#121216;--panel2:#19191f;--text:#fafafa;--muted:#a4a4af;--line:#2b2b34;--accent:#ff4f9a;--accent2:#8b5cf6;--ok:#34d399;--danger:#fb7185;--shadow:0 20px 60px #0007}
+    [data-theme="light"]{--bg:#f7f6fb;--panel:#fff;--panel2:#f0eef6;--text:#17151c;--muted:#686472;--line:#ded9e7;--shadow:0 20px 60px #4b3d6320}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.5 ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(circle at 15% -10%,#8b5cf622,transparent 28%),radial-gradient(circle at 90% 10%,#ff4f9a18,transparent 28%),var(--bg);color:var(--text)}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}.shell{max-width:1480px;margin:auto;padding:22px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}.brand{display:flex;gap:12px;align-items:center}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-size:23px;box-shadow:0 10px 28px #ff4f9a33}.brand h1{font-size:1.3rem;margin:0}.brand p{margin:1px 0 0;color:var(--muted);font-size:.9rem}.actions,.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.btn{border:1px solid var(--line);background:var(--panel2);padding:10px 14px;border-radius:12px;font-weight:650}.btn:hover{border-color:var(--accent)}.btn.primary{border:0;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff}.btn.ghost{background:transparent}.layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(360px,.75fr);gap:20px}.panel{background:color-mix(in srgb,var(--panel) 94%,transparent);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}.panel-head{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}.panel-head h2{font-size:1rem;margin:0}.panel-body{padding:20px}.upload{border:1.5px dashed #70677d;border-radius:17px;min-height:150px;display:grid;place-items:center;text-align:center;padding:16px;background:linear-gradient(135deg,#8b5cf60d,#ff4f9a0d);position:relative;overflow:hidden}.upload.drag{border-color:var(--accent);background:#ff4f9a12}.upload input{position:absolute;inset:0;opacity:0;cursor:pointer}.upload img{max-width:100%;max-height:250px;border-radius:12px;display:none}.upload.has img{display:block}.upload.has .placeholder{display:none}.small{font-size:.82rem;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:17px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:.84rem;font-weight:700;color:var(--muted)}select,input[type=text],input[type=number],textarea{width:100%;border:1px solid var(--line);background:var(--panel2);padding:11px 12px;border-radius:12px;outline:none}select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 18px) 51%,calc(100% - 13px) 51%;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}select:focus,input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px #ff4f9a18}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:7px 11px;font-size:.82rem}.chip.active{background:#ff4f9a1d;border-color:var(--accent);color:#ff8cbd}.section-title{margin:24px 0 10px;font-size:.92rem}.counter{padding:5px 9px;border-radius:99px;background:var(--panel2);color:var(--muted);font-size:.78rem}.result{position:sticky;top:18px}.promptbox{min-height:340px;resize:vertical;line-height:1.62}.statbar{display:flex;justify-content:space-between;color:var(--muted);font-size:.8rem;margin:8px 2px 14px}.history{display:grid;gap:9px;max-height:260px;overflow:auto}.history-item{border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--panel2);font-size:.82rem;display:flex;gap:8px;justify-content:space-between}.history-item span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.toast{position:fixed;right:22px;bottom:22px;background:#17171d;color:#fff;border:1px solid #33333d;padding:12px 15px;border-radius:13px;transform:translateY(120px);opacity:0;transition:.25s;z-index:9}.toast.show{transform:none;opacity:1}.toggle{display:flex;align-items:center;gap:8px}.toggle input{accent-color:var(--accent)}details{border-top:1px solid var(--line);margin-top:18px;padding-top:16px}summary{cursor:pointer;font-weight:700}.footer{color:var(--muted);font-size:.8rem;text-align:center;padding:20px}.kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 5px;font-size:.74rem}.preset-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.preset{padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);text-align:left}.preset b{display:block;font-size:.82rem}.preset span{font-size:.72rem;color:var(--muted)}
+    @media(max-width:980px){.layout{grid-template-columns:1fr}.result{position:static}}@media(max-width:640px){.shell{padding:12px}.topbar{align-items:flex-start}.brand p{display:none}.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.preset-grid{grid-template-columns:1fr 1fr}.actions .hide-mobile{display:none}.panel-body{padding:14px}.panel-head{padding:15px}.promptbox{min-height:280px}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><div class="logo">📸</div><div><h1>PAP Prompt Studio</h1><p>generator prompt foto personal, realistis, dan konsisten</p></div></div>
+      <div class="actions"><button class="btn ghost" id="themeBtn" aria-label="Ganti tema">☀️</button><button class="btn" id="resetBtn">Reset</button><button class="btn" id="randomAll">Random bebas</button><button class="btn primary" id="smartMix">✨ Auto mix & match</button></div>
+    </header>
+    <div class="layout">
+      <section class="panel">
+        <div class="panel-head"><h2>Atur konsep foto</h2><span class="counter" id="bankCount">memuat bank…</span></div>
+        <div class="panel-body">
+          <div class="upload" id="dropZone">
+            <input type="file" id="fileInput" accept="image/*" aria-label="Upload foto referensi">
+            <div class="placeholder"><div style="font-size:2rem">🖼️</div><b>Upload reference image</b><div class="small">klik atau drag & drop • diproses lokal di browser</div></div>
+            <img id="preview" alt="Preview reference">
+          </div>
+          <div class="row" style="margin-top:10px"><button class="btn" id="removeImage">Hapus gambar</button><label class="toggle small"><input type="checkbox" id="identity" checked> pertahankan identitas wajah</label></div>
+
+          <h3 class="section-title">Preset cepat</h3>
+          <div class="preset-grid" id="presets"></div>
+
+          <h3 class="section-title">Konteks dasar</h3>
+          <div class="grid">
+            <div class="field"><label>Mode prompt</label><select id="mode"><option>PAP ke pacar</option><option>Foto realistis</option><option>Fashion editorial</option><option>Lifestyle candid</option><option>Character reference</option></select></div>
+            <div class="field"><label>Bahasa hasil</label><select id="language"><option value="id">Indonesia</option><option value="en">English</option><option value="mix">Indonesia + English terms</option></select></div>
+            <div class="field"><label>Jam WIB</label><input id="time" type="text" placeholder="contoh: 22.30 WIB"></div>
+            <div class="field"><label>Rasio</label><select id="ratio"><option>9:16 portrait</option><option>4:5 portrait</option><option>3:4 portrait</option><option>1:1 square</option><option>16:9 landscape</option><option>3:2 landscape</option></select></div>
+            <div class="field full"><label>Pesan/konteks ke pacar</label><input id="context" type="text" placeholder="contoh: good night, baru selesai tugas dan kangen"></div>
+          </div>
+
+          <h3 class="section-title">Pilihan utama</h3>
+          <div class="grid" id="dynamicFields"></div>
+
+          <h3 class="section-title">Karakter hasil</h3>
+          <div class="chips" id="qualityChips"></div>
+          <div class="grid">
+            <div class="field full"><label>Instruksi tambahan</label><textarea id="extra" rows="3" placeholder="detail karakter, warna outfit, properti, continuity, larangan…"></textarea></div>
+            <div class="field full"><label>Negative prompt</label><textarea id="negative" rows="3">overprocessed skin, plastic texture, deformed hands, extra fingers, inconsistent identity, duplicated limbs, impossible camera placement, excessive HDR, oversaturated colors, text artifacts, watermark</textarea></div>
+          </div>
+          <details><summary>Pengaturan generator</summary><div class="grid"><div class="field"><label>Jumlah variasi auto mix</label><select id="variantCount"><option value="1">1 prompt</option><option value="3" selected>3 prompt</option><option value="5">5 prompt</option><option value="10">10 prompt</option></select></div><div class="field"><label>Gaya mix & match</label><select id="mixStyle"><option value="balanced">Balanced & realistis</option><option value="cute">Cute & manja</option><option value="candid">Candid natural</option><option value="cinematic">Cinematic</option><option value="fashion">Fashion/OOTD</option><option value="surprise">Surprise me</option></select></div><div class="field"><label>Format output</label><select id="format"><option value="paragraph">Paragraf natural</option><option value="structured">Terstruktur per label</option></select></div></div></details>
+        </div>
+      </section>
+
+      <aside class="panel result">
+        <div class="panel-head"><h2>Prompt editable</h2><button class="btn" id="generate">Generate <span class="kbd">Ctrl ↵</span></button></div>
+        <div class="panel-body">
+          <textarea class="promptbox" id="output" placeholder="pilih menu lalu tekan Generate…"></textarea>
+          <div class="statbar"><span id="words">0 kata</span><span id="chars">0 karakter</span></div>
+          <div class="row"><button class="btn primary" id="copy">Copy prompt</button><button class="btn" id="downloadTxt">Download .txt</button><button class="btn" id="savePreset">Simpan preset</button></div>
+          <h3 class="section-title">Riwayat lokal</h3><div class="history" id="history"><div class="small">Belum ada prompt.</div></div>
+        </div>
+      </aside>
+    </div>
+    <div class="footer">Semua upload, preset, dan riwayat tersimpan lokal di perangkatmu.</div>
+  </main>
+  <div class="toast" id="toast"></div>
+  <script>
+    const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+    const fieldMap=[
+      ['Jenis foto','jenis foto'],['Angle kamera','angle'],['Pose tubuh/tangan','pose'],['Ekspresi','ekspresi'],['Framing','framing'],['Lokasi','lokasi'],['Waktu/pencahayaan','waktu dan pencahayaan'],['Outfit','outfit'],['Konteks PAP','tujuan dan konteks pengiriman'],['Mood PAP','mood dan pesan emosional'],['Properti','properti yang memperkuat cerita'],['Efek smartphone','efek kamera smartphone natural'],['Efek flash','efek flash'],['Efek gerak','efek gerak dan shutter'],['Efek optik','efek optik dan atmosfer'],['Efek analog','efek analog dan nostalgia'],['Efek digital','efek digital, chat, dan sosial media'],['Fokus','fokus dan depth of field'],['Exposure','exposure dan dynamic range'],['Warna','white balance dan warna']
+    ];
+    const qualities=['realistic skin texture','neutral iPhone RAW look','minimal HDR','natural asymmetry','fine sensor grain','plausible camera placement','anatomically natural hands','candid snapshot','HD crisp detail','consistent identity','consistent continuity','no warm filter'];
+    const presets=[
+      ['good morning','sleepy selfie, cahaya pagi','PAP good morning baru bangun'],['good night','soft dan manja','PAP good night sebelum tidur'],['outfit check','full-body OOTD','PAP meminta pendapat outfit'],['lagi kuliah','candid campus','PAP saat jeda kelas'],['date ready','polished reveal','Outfit reveal sebelum berangkat'],['kangen','LDR intimate','PAP kangen'],['hujan','cozy rainy day','Hujan pagi di balik jendela'],['random PAP','spontan natural','PAP random tanpa diminta'],['direct flash','night snapshot','Direct-flash nightlife aesthetic']
+    ];
+    let bank={}, customPresets=JSON.parse(localStorage.getItem('papCustomPresets')||'[]');
+    function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
+    function normalize(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()}
+    async function loadBank(){
+      const md=await fetch('./bank.md').then(r=>r.text()); let section='',sub=''; let count=0;
+      md.split(/\r?\n/).forEach(line=>{if(line.startsWith('## ')){section=line.slice(3).trim();sub=''}else if(line.startsWith('### ')){sub=line.slice(4).trim();bank[normalize(sub)]??=[]}else if(line.startsWith('- ')&&sub){bank[normalize(sub)].push(line.slice(2).trim());count++}});
+      $('#bankCount').textContent=count.toLocaleString('id-ID')+' opsi aktif'; renderFields();
+    }
+    function findOptions(key){const nk=normalize(key);let exact=bank[nk];if(exact?.length)return exact;let hit=Object.keys(bank).find(k=>k.includes(nk)||nk.includes(k));return bank[hit]||[]}
+    function renderFields(){
+      $('#dynamicFields').innerHTML=fieldMap.map(([label,key],i)=>`<div class="field"><label>${label}</label><select data-key="${key}" id="f${i}"><option value="">— pilih atau random —</option>${findOptions(key).map(v=>`<option>${escapeHtml(v)}</option>`).join('')}</select></div>`).join('');
+    }
+    function escapeHtml(s){return s.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
+    function renderPresets(){
+      const all=[...presets,...customPresets.map(p=>[p.name,'preset tersimpan',p.context])];
+      $('#presets').innerHTML=all.map((p,i)=>`<button class="preset" data-preset="${i}"><b>${p[0]}</b><span>${p[1]}</span></button>`).join('');
+      $$('#presets .preset').forEach((b,i)=>b.onclick=()=>applyPreset(all[i]));
+    }
+    function renderQualities(){
+      $('#qualityChips').innerHTML=qualities.map((q,i)=>`<button class="chip ${i<6?'active':''}" data-value="${q}">${q}</button>`).join('');
+      $$('.chip').forEach(c=>c.onclick=()=>c.classList.toggle('active'));
+    }
+    function applyPreset(p){$('#context').value=p[2];randomize();generate();toast('Preset diterapkan')}
+    function pick(arr){return arr[Math.floor(Math.random()*arr.length)]||''}
+    function randomize(){
+      $$('[data-key]').forEach(sel=>{const opts=findOptions(sel.dataset.key);if(opts.length)sel.value=pick(opts)});
+      if(!$('#time').value){const d=new Date(),parts=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(d);$('#time').value=`${parts.find(x=>x.type==='hour').value}.${parts.find(x=>x.type==='minute').value} WIB`}
+    }
+    const mixScenarios={
+      balanced:{context:['PAP random tanpa diminta','PAP mengabari keadaan','PAP kangen'],map:{'jenis foto':['selfie','candid','lifestyle'],'angle':['eye level','three-quarter','arm'],'pose':['duduk','berdiri','rambut'],'ekspresi':['soft','gentle','natural'],'framing':['chest','waist','wide'],'lokasi':['kamar','café','jendela'],'waktu dan pencahayaan':['soft','window','natural'],'outfit':['casual','baby tee','cardigan'],'efek kamera smartphone natural':['neutral','grain','natural']}},
+      cute:{context:['PAP kangen dan sedikit manja','PAP balasan setelah dipuji','PAP good night'],map:{'jenis foto':['selfie','pap'],'angle':['high','eye level','top-down'],'pose':['pipi','bantal','finger heart','rebahan'],'ekspresi':['shy','pout','playful','sleepy'],'framing':['close','chest'],'lokasi':['kamar','kasur'],'waktu dan pencahayaan':['soft','bedside','window'],'outfit':['pajama','tank','hoodie'],'mood dan pesan emosional':['manja','kangen','malu'],'properti yang memperkuat cerita':['boneka','bantal','hadiah'],'efek kamera smartphone natural':['front-camera','grain','natural']}},
+      candid:{context:['PAP aktivitas random hari ini','PAP sedang sibuk tapi tetap mengabari','PAP baru selesai kegiatan'],map:{'jenis foto':['candid','lifestyle','timer'],'angle':['three-quarter','observational','eye level'],'pose':['berjalan','membaca','minum','mengetik','memasak'],'ekspresi':['laugh','natural','thoughtful'],'framing':['wide','environmental','waist'],'lokasi':['café','kampus','dapur','kamar'],'waktu dan pencahayaan':['available','window','daylight'],'outfit':['casual','campus','basic'],'efek gerak dan shutter':['slight','motion','live-photo'],'efek kamera smartphone natural':['camera shake','sensor grain','minimal']}},
+      cinematic:{context:['PAP malam dengan mood cinematic','PAP perjalanan pulang sambil kangen','PAP seperti film still khusus pacar'],map:{'jenis foto':['cinematic','film-still','noir'],'angle':['low','three-quarter','over-the-shoulder'],'pose':['menoleh','berjalan','jendela'],'ekspresi':['dreamy','mysterious','distant'],'framing':['negative space','wide','diagonal'],'lokasi':['jalan','rooftop','kendaraan','jendela'],'waktu dan pencahayaan':['blue hour','night','rim','backlight'],'outfit':['jacket','coat','monochrome'],'efek optik dan atmosfer':['flare','reflection','haze','rain'],'white balance dan warna':['cool','mixed','teal'],'efek analog dan nostalgia':['film','grain','halation']}},
+      fashion:{context:['PAP outfit check minta pendapat pacar','Final outfit reveal sebelum pergi','PAP OOTD khusus pacar'],map:{'jenis foto':['fashion','mirror','lookbook'],'angle':['low','three-quarter','eye level'],'pose':['satu kaki','tangan di saku','berdiri'],'ekspresi':['confident','model','smirk'],'framing':['full-body','knee','three-quarter'],'lokasi':['cermin','lift','studio','urban'],'waktu dan pencahayaan':['direct flash','daylight','softbox'],'outfit':['streetwear','korean','dress','blazer','crop'],'efek flash':['direct','flash'],'fokus dan depth of field':['seluruh','eye autofocus','background']}},
+      surprise:null
+    };
+    function smartPick(key,terms=[]){const opts=findOptions(key);const hits=opts.filter(v=>terms.some(t=>normalize(v).includes(normalize(t))));return pick(hits.length?hits:opts)}
+    function applySmartMix(style=$('#mixStyle').value){
+      if(style==='surprise')style=pick(['balanced','cute','candid','cinematic','fashion']); const sc=mixScenarios[style];
+      $('#context').value=pick(sc.context); for(const sel of $$('[data-key]')){const terms=sc.map[sel.dataset.key]||[];sel.value=smartPick(sel.dataset.key,terms)}
+      const now=new Date(),parts=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(now);$('#time').value=`${parts.find(x=>x.type==='hour').value}.${parts.find(x=>x.type==='minute').value} WIB`;
+      return style;
+    }
+    function selected(){return Object.fromEntries($$('[data-key]').map(s=>[s.dataset.key,s.value]).filter(x=>x[1]))}
+    function buildPrompt(){
+      const s=selected(), q=$$('.chip.active').map(c=>c.dataset.value), ctx=$('#context').value.trim(), extra=$('#extra').value.trim(), identity=$('#identity').checked;
+      const base=[]; base.push(`${$('#mode').value}${ctx?`, konteks: ${ctx}`:''}`); if(identity)base.push('gunakan foto referensi yang diunggah hanya sebagai identitas wajah; pertahankan fitur wajah, proporsi, skin tone, rambut, dan asimetri natural');
+      for(const [label,key] of fieldMap){if(s[key])base.push(`${label.toLowerCase()}: ${s[key]}`)}
+      base.push(`framing ratio: ${$('#ratio').value}`); if($('#time').value)base.push(`waktu: ${$('#time').value}`); if(q.length)base.push(q.join(', ')); if(extra)base.push(extra);
+      const neg=$('#negative').value.trim(); let out;
+      if($('#format').value==='structured')out=base.map((x,i)=>`${i+1}. ${x}`).join('\n')+(neg?`\n\nNEGATIVE PROMPT:\n${neg}`:'');
+      else out=base.join('. ').replace(/\.\s*\./g,'.')+'.'+(neg?`\n\nNegative prompt: ${neg}.`:'');
+      if($('#language').value==='en')out='Create a photorealistic image. '+out; else if($('#language').value==='mix')out='Create an ultra-realistic personal photo. '+out;
+      return out;
+    }
+    function generate(){const out=buildPrompt();$('#output').value=out;updateStats();saveHistory(out)}
+    function generateMix(){const n=+$('#variantCount').value,style=$('#mixStyle').value,results=[];for(let i=0;i<n;i++){const used=applySmartMix(style);results.push(`VARIASI ${i+1} — ${used.toUpperCase()}\n${buildPrompt()}`)}const out=results.join('\n\n━━━━━━━━━━━━━━━━━━━━\n\n');$('#output').value=out;updateStats();saveHistory(out);toast(`${n} mix & match dibuat`)}
+    function updateStats(){const v=$('#output').value;$('#chars').textContent=v.length+' karakter';$('#words').textContent=(v.trim()?v.trim().split(/\s+/).length:0)+' kata'}
+    function saveHistory(text){if(!text)return;let h=JSON.parse(localStorage.getItem('papHistory')||'[]');h=[text,...h.filter(x=>x!==text)].slice(0,10);localStorage.setItem('papHistory',JSON.stringify(h));renderHistory()}
+    function renderHistory(){const h=JSON.parse(localStorage.getItem('papHistory')||'[]');$('#history').innerHTML=h.length?h.map((x,i)=>`<div class="history-item"><span>${escapeHtml(x)}</span><button class="btn" data-h="${i}">Pakai</button></div>`).join(''):'<div class="small">Belum ada prompt.</div>';$$('[data-h]').forEach(b=>b.onclick=()=>{$('#output').value=h[+b.dataset.h];updateStats()})}
+    function reset(){document.querySelectorAll('select').forEach(s=>s.selectedIndex=0);document.querySelectorAll('input[type=text],textarea:not(#negative)').forEach(x=>x.value='');$$('.chip').forEach((c,i)=>c.classList.toggle('active',i<6));$('#ratio').value='9:16 portrait';$('#identity').checked=true;$('#output').value='';updateStats();removeImage();toast('Form direset')}
+    const dz=$('#dropZone'), fi=$('#fileInput');
+    fi.onchange=()=>{const f=fi.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{$('#preview').src=e.target.result;dz.classList.add('has')};r.readAsDataURL(f)};
+    ['dragenter','dragover'].forEach(e=>dz.addEventListener(e,x=>{x.preventDefault();dz.classList.add('drag')}));['dragleave','drop'].forEach(e=>dz.addEventListener(e,x=>{x.preventDefault();dz.classList.remove('drag')}));
+    function removeImage(){$('#preview').src='';fi.value='';dz.classList.remove('has')}$('#removeImage').onclick=removeImage;
+    $('#generate').onclick=generate;$('#randomAll').onclick=()=>{randomize();generate()};$('#smartMix').onclick=generateMix;$('#resetBtn').onclick=reset;$('#output').oninput=updateStats;
+    $('#copy').onclick=async()=>{await navigator.clipboard.writeText($('#output').value);toast('Prompt disalin')};
+    $('#downloadTxt').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('#output').value],{type:'text/plain'}));a.download='pap-prompt.txt';a.click();URL.revokeObjectURL(a.href)};
+    $('#savePreset').onclick=()=>{const name=prompt('Nama preset?');if(!name)return;customPresets.push({name,context:$('#context').value});localStorage.setItem('papCustomPresets',JSON.stringify(customPresets));renderPresets();toast('Preset disimpan')};
+    $('#themeBtn').onclick=()=>{const light=document.documentElement.dataset.theme!=='light';document.documentElement.dataset.theme=light?'light':'dark';$('#themeBtn').textContent=light?'🌙':'☀️';localStorage.setItem('papTheme',light?'light':'dark')};
+    document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.key==='Enter')generate()});
+    if(localStorage.getItem('papTheme')==='light'){$('#themeBtn').click()}renderQualities();renderPresets();renderHistory();loadBank().catch(()=>{$('#bankCount').textContent='bank gagal dimuat';toast('Bank data gagal dimuat')});
+  </script>
+</body>
+</html>
