@@ -23,8 +23,8 @@ Generator prompt foto modern yang membaca seluruh pilihan dari `bank.md`.
 - Dua mode dewasa terpisah: 21+ Mature NSFW non-explicit dan 21+ After Party dengan scene, kondisi, jejak pesta, recovery action, serta conflict guard untuk intoxication
 - Beginner-friendly onboarding dengan tiga jalur, guided progress, quick-start directions, mode pemula, contextual tooltips, dan karakter pixel interaktif bernama Pipi
 - Distraction-free help: Pipi minimized secara default tanpa pop-up otomatis, plus Bikini Only Lock yang menonaktifkan dan menghapus seluruh komponen outfit yang bertabrakan
-- Real-time preview pipeline untuk semua kontrol, dengan live prompt dan visual mock preview yang merespons mode, scene, camera, lighting, flash, color treatment, framing, serta camera imperfections
-- Dedicated 21+ Auto Mix engine dengan bank adult-only non-explicit tersendiri untuk photo type, angle, pose, expression, framing, location, lighting, mood, camera effects, context, outfit, material, dan jalur bikini-only
+- Prompt Sync Preview untuk semua kontrol: prompt, mode, scene, camera, pose, outfit, lighting, flash, color treatment, framing, serta camera imperfections diperbarui real-time. Gambar referensi hanya menerima simulasi styling; perubahan pose/outfit visual memerlukan image-generation backend.
+- Dedicated 21+ Auto Mix engine dengan full reroll seluruh kontrol yang tidak dikunci, anti-repeat per kategori, bank adult-only non-explicit, jalur bikini-only, dan Girlfriend Material Lock aktif secara default
 
 ## Menjalankan lokal
 

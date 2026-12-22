@@ -3011,6 +3011,39 @@ Contoh:
 - [21+ After Party] Menutup tirai dan meredupkan lampu
 - [21+ After Party] Meminta bantuan medis bila gejala memburuk
 
+### 21+ girlfriend material
+
+- PAP private yang terasa khusus dibuat untuk pacar
+- Tatapan kangen setelah seharian tidak bertemu
+- Senyum manja sambil menunggu balasan chat
+- Outfit check dewasa sambil meminta pendapat pacar
+- Good night PAP yang lembut dan personal
+- Morning PAP dengan energi clingy tetapi natural
+- Candid baru selesai bersiap untuk video call
+- Pose playful seolah sedang menggoda pacar dari jauh
+- Ekspresi affectionate dengan eye contact yang hangat
+- Selfie spontan karena tiba-tiba teringat pacar
+- PAP dari kamar dengan suasana aman dan nyaman
+- Mirror selfie sebelum date night bersama pacar
+- Foto private dengan hadiah dari pacar sebagai properti
+- Senyum malu setelah menerima pujian dari pacar
+- Sedikit pout karena sedang minta diperhatikan
+- Tatapan percaya diri tetapi tetap sweet dan approachable
+- Foto personal yang terasa seperti bagian dari percakapan
+- Pose santai di kasur sambil menunggu telepon pacar
+- PAP kangen dengan pesan emosional yang jelas
+- Selfie setelah mandi dan bersiap santai di rumah
+- Outfit reveal personal sebelum berangkat bertemu pacar
+- Ekspresi playful setelah mengirim pesan jahil
+- Foto intimate non-explicit dengan rasa aman dan saling percaya
+- Candid sedang memeluk boneka pemberian pacar
+- PAP sebelum tidur dengan pencahayaan kamar yang lembut
+- Close-up dengan senyum kecil khusus untuk pacar
+- Foto private yang spontan, bukan editorial berjarak
+- Pose cozy sambil memakai barang pinjaman pacar
+- Tatapan lembut seolah sedang mendengarkan voice note pacar
+- Girlfriend material dewasa: affectionate lebih dominan daripada sensual
+
 ## Sumber riset utama
 
 - Nikon, “Composing Photographs” dan panduan portrait: eksplorasi angle, jarak, negative space, orientasi, pose 45°, crop, serta bounce light.
