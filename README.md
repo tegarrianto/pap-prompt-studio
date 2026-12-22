@@ -20,6 +20,7 @@ Generator prompt foto modern yang membaca seluruh pilihan dari `bank.md`.
 - 462 komponen outfit terstruktur (atasan, bawahan, dress, outerwear, footwear, aksesori, material, vibe, coverage, occasion) dengan compatibility-aware outfit mixer
 - Coverage spectrum terpisah untuk SFW covered, SFW skin-showing, Flirty controlled, 18+ suggestive non-explicit, dan mature non-explicit boundary
 - 50 pilihan bikini/swimwear, 20 mature heat styling presets, heat intensity 1–10, serta upload galeri terpisah untuk wajah, outfit, dan lokasi
+- Dua mode dewasa terpisah: 21+ Mature NSFW non-explicit dan 21+ After Party dengan scene, kondisi, jejak pesta, recovery action, serta conflict guard untuk intoxication
 
 ## Menjalankan lokal
 

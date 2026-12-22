@@ -2678,6 +2678,93 @@ Contoh:
 - Jam, cuaca, pakaian, rambut, dan cahaya harus mengikuti cerita sebelumnya.
 - Foto yang dikirim ke pacar sebaiknya terasa punya maksud emosional, bukan sekadar pose acak.
 
+### After party scene
+
+- [21+ After Party] Kamar hotel berantakan setelah pesta
+- [21+ After Party] Kamar kos dengan outfit dan aksesori berserakan
+- [21+ After Party] Suite dengan tirai setengah terbuka menjelang pagi
+- [21+ After Party] Area vanity penuh makeup dan tisu bekas
+- [21+ After Party] Lantai dekat ranjang dengan heels terlepas
+- [21+ After Party] Sofa ruang tamu setelah house party
+- [21+ After Party] Kamar mandi untuk recovery setelah pesta
+- [21+ After Party] Duduk aman di lantai dekat bathtub
+- [21+ After Party] Bersandar di sisi ranjang sambil minum air
+- [21+ After Party] Morning-after dengan sinar matahari masuk
+- [21+ After Party] Lampu neon pesta masih menyala redup
+- [21+ After Party] Balkon hotel dengan udara pagi
+- [21+ After Party] Lorong hotel saat kembali ke kamar
+- [21+ After Party] Meja samping ranjang penuh barang kecil pesta
+- [21+ After Party] Close-up candid di depan cermin berembun
+- [21+ After Party] Teman membantu membereskan kamar
+- [21+ After Party] Sudut kamar dengan confetti dan pita
+- [21+ After Party] Recovery corner dengan air, handuk, dan ember
+- [21+ After Party] Duduk di sofa sambil melepas aksesori
+- [21+ After Party] Tertidur aman dengan posisi recovery
+
+### After party condition
+
+- [21+ After Party] Tipsy ringan tetapi masih sadar dan stabil
+- [21+ After Party] Lelah setelah pesta panjang
+- [21+ After Party] Pusing ringan sambil duduk aman
+- [21+ After Party] Hangover pagi dengan mata sayu
+- [21+ After Party] Makeup memudar dan rambut berantakan
+- [21+ After Party] Ekspresi blank karena kelelahan
+- [21+ After Party] Menahan mual secara non-grafis
+- [21+ After Party] Baru selesai muntah secara non-grafis, sedang recovery
+- [21+ After Party] Mengantuk dan ingin segera istirahat
+- [21+ After Party] Emosional setelah malam yang ramai
+- [21+ After Party] Tertawa lelah bersama teman terpercaya
+- [21+ After Party] Sudah sadar penuh, membereskan kekacauan
+- [21+ After Party] Dehidrasi ringan dan sedang minum air
+- [21+ After Party] Menenangkan napas di kamar mandi
+- [21+ After Party] Merasa lebih baik setelah mendapat bantuan
+
+### After party traces
+
+- [21+ After Party] Gelas kosong dan es yang sudah mencair
+- [21+ After Party] Botol minuman kosong di meja, tanpa konsumsi aktif
+- [21+ After Party] Confetti, pita, dan kartu undangan berserakan
+- [21+ After Party] Heels, clutch, dan jaket pesta di lantai
+- [21+ After Party] Makeup pouch terbuka dan cotton pad bekas
+- [21+ After Party] Tisu kusut dan handuk lembap
+- [21+ After Party] Ponsel dengan baterai hampir habis
+- [21+ After Party] Air mineral dan minuman elektrolit
+- [21+ After Party] Ember bersih diletakkan untuk berjaga-jaga
+- [21+ After Party] Kemasan kontrasepsi tertutup sebagai detail latar non-grafis
+- [21+ After Party] Bungkus kontrasepsi kosong tanpa produk, cairan, atau aktivitas terlihat
+- [21+ After Party] Struk taksi dan wristband venue
+- [21+ After Party] Pizza box dan camilan tengah malam
+- [21+ After Party] Selimut kusut dan bantal jatuh
+- [21+ After Party] Kacamata pesta dan aksesori rambut berserakan
+- [21+ After Party] Foto instan pesta tersebar di meja
+- [21+ After Party] Lampu dekorasi masih menyala
+- [21+ After Party] Obat bebas tetap tertutup dan tidak sedang dikonsumsi
+- [21+ After Party] Tas teman tertinggal di kursi
+- [21+ After Party] Catatan memastikan semua teman sudah pulang aman
+
+### After party recovery
+
+- [21+ After Party] Minum air perlahan sambil duduk tegak
+- [21+ After Party] Minum oralit atau elektrolit sesuai petunjuk kemasan
+- [21+ After Party] Membasuh wajah dengan air dingin
+- [21+ After Party] Menghapus makeup dengan lembut
+- [21+ After Party] Mengikat rambut sebelum beristirahat
+- [21+ After Party] Berbaring menyamping dalam posisi recovery
+- [21+ After Party] Teman terpercaya berjaga di dekatnya
+- [21+ After Party] Menelepon transportasi aman
+- [21+ After Party] Mengirim kabar sudah sampai dengan selamat
+- [21+ After Party] Membuka jendela untuk udara segar
+- [21+ After Party] Duduk diam sambil menenangkan napas
+- [21+ After Party] Mengganti pakaian pesta dengan homewear tertutup
+- [21+ After Party] Menyiapkan handuk dan ember secara aman
+- [21+ After Party] Memeriksa ponsel untuk kabar teman
+- [21+ After Party] Membereskan pecahan atau bahaya dengan bantuan orang sadar
+- [21+ After Party] Tidur setelah kondisi stabil dan terpantau
+- [21+ After Party] Sarapan ringan saat sudah sadar penuh
+- [21+ After Party] Mandi setelah kondisi benar-benar stabil
+- [21+ After Party] Menutup tirai dan meredupkan lampu
+- [21+ After Party] Meminta bantuan medis bila gejala memburuk
+
 ## Sumber riset utama
 
 - Nikon, “Composing Photographs” dan panduan portrait: eksplorasi angle, jarak, negative space, orientasi, pose 45°, crop, serta bounce light.
