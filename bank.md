@@ -1664,6 +1664,82 @@ Kumpulan opsi modular untuk menyusun prompt foto realistis, PAP, portrait, fashi
 - corset-detail dress with opaque cups and full lining
 - sheer skirt overlay over opaque mini lining
 
+### Outfit swimwear bikini
+
+- [SFW swim] classic triangle bikini with secure coverage
+- [SFW swim] halter-neck bikini set
+- [SFW swim] high-waist bikini set
+- [SFW swim] sporty racerback bikini
+- [SFW swim] scoop-neck bikini top + high-waist bottom
+- [SFW swim] bandeau bikini with removable straps
+- [SFW swim] underwire bikini with standard coverage
+- [SFW swim] tankini set
+- [SFW swim] longline bikini top + high-waist bottom
+- [SFW swim] color-block athletic bikini
+- [SFW swim] ribbed-texture bikini
+- [SFW swim] gingham bikini set
+- [SFW swim] floral-print bikini set
+- [SFW swim] tropical-print bikini set
+- [SFW swim] crochet-look bikini with opaque lining
+- [SFW swim] one-shoulder bikini set
+- [SFW swim] asymmetric bikini set
+- [SFW swim] ruffle-trim bikini set
+- [SFW swim] wrap-front bikini top + standard bottom
+- [SFW swim] bikini + oversized linen shirt
+- [SFW swim] bikini + long beach kimono
+- [SFW swim] bikini + sarong wrap
+- [SFW swim] bikini + high-waist linen trousers
+- [SFW swim] bikini + crochet cover-up dress
+- [SFW swim] bikini + denim shorts for beach context
+- [SFW swim] one-piece swimsuit with waist belt
+- [SFW swim] square-neck one-piece swimsuit
+- [SFW swim] sporty zip-front one-piece swimsuit
+- [SFW swim] rash-guard swim set
+- [SFW swim] modest long-sleeve swim set
+- [18+ swim non-explicit] string-tie triangle bikini, secure intimate coverage
+- [18+ swim non-explicit] high-cut bikini bottom + supportive top
+- [18+ swim non-explicit] Brazilian-cut bikini bottom with secure coverage
+- [18+ swim non-explicit] cheeky-cut bikini bottom, adult resort context
+- [18+ swim non-explicit] micro-style triangle silhouette with opaque secure panels
+- [18+ swim non-explicit] metallic bikini set
+- [18+ swim non-explicit] wet-look black bikini
+- [18+ swim non-explicit] strappy bikini with no intimate exposure
+- [18+ swim non-explicit] cutout monokini with secure opaque panels
+- [18+ swim non-explicit] plunge one-piece swimsuit with secure bust support
+- [18+ swim non-explicit] side-tie bikini + sheer sarong below waist
+- [18+ swim non-explicit] bikini under open white beach shirt
+- [18+ swim non-explicit] bikini + body-chain styling over covered areas
+- [18+ swim non-explicit] satin-look bikini for poolside editorial
+- [18+ swim non-explicit] animal-print bikini for adult beach editorial
+- [18+ swim non-explicit] neon bikini for direct-flash pool party
+- [18+ swim non-explicit] minimal bandeau bikini with secure grip construction
+- [18+ swim non-explicit] high-leg one-piece swimsuit, non-transparent
+- [18+ swim non-explicit] lace-up side swimsuit with opaque base
+- [18+ swim non-explicit] bikini + cropped mesh top over secure swimwear
+
+### Outfit mature heat styling
+
+- confident direct gaze + relaxed lips + close camera distance
+- playful over-the-shoulder gaze + open-back outfit
+- wet-hair poolside look + water droplets + direct flash
+- glossy skin highlights + humid resort-night ambience
+- bold fitted silhouette + controlled hip shift pose
+- sitting poolside with elongated posture and secure swimwear coverage
+- standing by shower wall in swimwear, no nudity, water-safe context
+- oversized shirt slipping slightly off one shoulder over secure bikini
+- satin robe loosely draped over opaque lounge set
+- bedroom direct-flash fashion editorial, fully dressed
+- mirror selfie with confident gaze and fitted outfit
+- low-angle fashion framing with secure hem coverage
+- side-profile pose emphasizing silhouette without intimate exposure
+- back-facing pose with head turned toward camera, secure coverage
+- close-up collarbone and shoulder emphasis
+- waist-up framing emphasizing neckline and jewelry
+- full-body resort pose with high-cut swim styling
+- seated edge-of-bed fashion pose, legs angled naturally, fully clothed
+- soft red ambient light + cool direct flash contrast
+- moody blue-hour balcony styling with bold silhouette
+
 ### Outfit occasion
 
 - staying at home
