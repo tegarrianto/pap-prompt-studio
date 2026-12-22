@@ -1,54 +1,45 @@
-# PAP Prompt Studio
+# PAP Girlfriend Studio
 
-Generator prompt foto modern yang membaca seluruh pilihan dari `bank.md`.
+Pembuat momen PAP personal, natural, konsisten, dan terasa dikirim khusus kepada pacar; dari cute sampai mature 21+ non-explicit.
 
-## Fitur
+## Yang berubah pada rebuild ini
 
-- Upload dan preview foto referensi secara lokal
-- Puluhan menu yang dibangun otomatis dari bank data
-- Preset PAP, randomizer, prompt editable, copy, dan download TXT
-- Riwayat dan preset custom melalui localStorage
-- Responsive, dark/light mode, tanpa framework dan tanpa backend
-- Siap untuk GitHub Pages
-- Smart auto mix & match dengan compatibility presets
-- Searchable menu, field lock, dan 10 pilihan variasi sekaligus
-- Advanced controls untuk kamera, lensa, exposure, cuaca, rambut, makeup, aksesori, warna, skin rendering, serta camera imperfections
-- Professional app shell dengan sidebar, workflow tabs, command palette, prompt inspector, compatibility score, dan autosave
-- Searchable custom dropdowns, project import/export JSON, undo, multi-reference board, serta quality diagnostics
-- Variant result cards terpisah dengan Copy, Regenerate, Favorite, Download, inline editing, dan Compare mode per prompt
-- Content modes SFW, Romantic, Flirty, dan Naughty 18+ non-explicit dengan flirt intensity, outfit coverage, safety guardrails, dan Convert to SFW per prompt
-- 462 komponen outfit terstruktur (atasan, bawahan, dress, outerwear, footwear, aksesori, material, vibe, coverage, occasion) dengan compatibility-aware outfit mixer
-- Coverage spectrum terpisah untuk SFW covered, SFW skin-showing, Flirty controlled, 18+ suggestive non-explicit, dan mature non-explicit boundary
-- 50 pilihan bikini/swimwear, 20 mature heat styling presets, heat intensity 1–10, serta upload galeri terpisah untuk wajah, outfit, dan lokasi
-- Dua mode dewasa terpisah: 21+ Mature NSFW non-explicit dan 21+ After Party dengan scene, kondisi, jejak pesta, recovery action, serta conflict guard untuk intoxication
-- Beginner-friendly onboarding dengan tiga jalur, guided progress, quick-start directions, mode pemula, contextual tooltips, dan karakter pixel interaktif bernama Pipi
-- Distraction-free help: Pipi minimized secara default tanpa pop-up otomatis, plus Bikini Only Lock yang menonaktifkan dan menghapus seluruh komponen outfit yang bertabrakan
-- Prompt Sync Preview untuk semua kontrol: prompt, mode, scene, camera, pose, outfit, lighting, flash, color treatment, framing, serta camera imperfections diperbarui real-time. Gambar referensi hanya menerima simulasi styling; perubahan pose/outfit visual memerlukan image-generation backend.
-- Dedicated 21+ Auto Mix engine dengan full reroll seluruh kontrol yang tidak dikunci, anti-repeat per kategori, bank adult-only non-explicit, jalur bikini-only, dan Girlfriend Material Lock aktif secara default
+- Arsitektur baru tanpa framework dan tanpa build process: `index.html`, `styles.css`, dan `app.js`.
+- Quick Create sebagai tampilan utama, dengan Fine Tune, Camera Lab, dan Prompt Inspector sebagai drawer.
+- Tiga mode yang tetap girlfriend-material: Girlfriend, Girlfriend After Dark, dan Mature 21+ Non-Explicit.
+- Moment Engine berisi 14 konteks dengan kombinasi lokasi, aktivitas, ekspresi, properti, lighting, outfit, dan caption yang relevan.
+- Relationship Mood dan Visual Intensity dipisah.
+- Body Focus Composer menghubungkan fokus tubuh dengan framing, pose, dan posisi tangan.
+- Wardrobe Engine memakai schema terstruktur untuk pieces, coverage, fit, material, color, midriff, compatibility, dan construction.
+- Exact Outfit Only dan Bikini Only menghapus komponen pakaian yang bertentangan pada prompt compiler.
+- Random All, Random Section, Surprise Me, field/section lock, seeded RNG, serta recent-history anti-repeat lima hasil.
+- Continuity Engine: Continue This Moment, Same Outfit New Pose, Two Hours Later, Change Activity/Location, Next Part of the Night, dan daypart progression.
+- Tiga caption kontekstual per hasil: cute/manja, teasing/flirty, dan natural spontaneous.
+- Live Scene Preview yang jujur sebagai representasi scene, bukan klaim hasil render AI.
+- Draft, lock, history, dan state tersimpan melalui `localStorage`.
+- Dark muted neo-brutalism menggunakan palette proyek dan responsive mobile stepper.
 
-## Menjalankan lokal
+`dist/bank.md` tetap disertakan sebagai arsip bank data lama. Preset yang relevan sudah diringkas menjadi schema terstruktur di runtime baru; data lama tidak dihapus.
 
-Karena aplikasi mengambil `bank.md` menggunakan `fetch`, jalankan web server sederhana:
+## Menjalankan
+
+Tidak membutuhkan proses build. Jalankan static server dari root repository:
 
 ```bash
-python3 -m http.server 8080
+python3 -m http.server 8080 --directory dist
 ```
 
-Buka `http://localhost:8080`.
+Kemudian buka `http://localhost:8080`.
 
-## Upload ke GitHub
+## Pengujian
 
 ```bash
-git init
-git add .
-git commit -m "Build PAP Prompt Studio"
-git branch -M main
-git remote add origin https://github.com/USERNAME/NAMA-REPO.git
-git push -u origin main
+node tests/engine.test.js
+node --check dist/app.js
 ```
 
-Untuk GitHub Pages, pilih **Settings → Pages → Deploy from a branch**, branch `main`, folder `/ (root)`.
+Pengujian mencakup random tanpa lock, random dengan lock, random section, anti-repeat pose, Exact Outfit Only, Bikini Only, visible midriff, tiga mode, continuity, state round-trip, caption, dan safe after-party recovery.
 
-## Memperbarui pilihan
+## Batasan preview
 
-Edit `bank.md` dengan struktur heading dan bullet yang sama. Menu generator akan membaca opsi baru secara otomatis.
+Live Scene Preview memperbarui komposisi, outfit, lokasi, camera, lighting, mood, body focus, caption, dan lock secara real-time. Mengubah reference menjadi gambar final dengan pose/outfit baru membutuhkan image-generation API eksternal dan tidak dipalsukan oleh preview lokal.
