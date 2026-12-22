@@ -133,7 +133,7 @@
   <script>
     const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
     const fieldMap=[
-      ['Jenis foto','jenis foto'],['Angle kamera','angle'],['Pose tubuh/tangan','pose'],['Ekspresi','ekspresi'],['Framing','framing'],['Lokasi','lokasi'],['Waktu/pencahayaan','waktu dan pencahayaan'],['Outfit','outfit'],['Konteks PAP','tujuan dan konteks pengiriman'],['Mood PAP','mood dan pesan emosional'],['Properti','properti yang memperkuat cerita'],['Efek smartphone','efek kamera smartphone natural'],['Efek flash','efek flash'],['Efek gerak','efek gerak dan shutter'],['Efek optik','efek optik dan atmosfer'],['Efek analog','efek analog dan nostalgia'],['Efek digital','efek digital, chat, dan sosial media'],['Fokus','fokus dan depth of field'],['Exposure','exposure dan dynamic range'],['Warna','white balance dan warna']
+      ['Jenis foto','jenis foto'],['Angle kamera','angle'],['Pose tubuh/tangan','pose'],['Ekspresi','ekspresi'],['Framing','framing'],['Lokasi','lokasi'],['Waktu/pencahayaan','waktu dan pencahayaan'],['Atasan','outfit atasan'],['Bawahan','outfit bawahan'],['Dress / one-piece','outfit dress one piece'],['Outerwear','outfit outerwear'],['Footwear','outfit footwear'],['Aksesori outfit','outfit accessories'],['Material outfit','outfit material dan tekstur'],['Vibe outfit','outfit vibe'],['Coverage outfit','outfit coverage'],['Occasion outfit','outfit occasion'],['Konteks PAP','tujuan dan konteks pengiriman'],['Mood PAP','mood dan pesan emosional'],['Properti','properti yang memperkuat cerita'],['Efek smartphone','efek kamera smartphone natural'],['Efek flash','efek flash'],['Efek gerak','efek gerak dan shutter'],['Efek optik','efek optik dan atmosfer'],['Efek analog','efek analog dan nostalgia'],['Efek digital','efek digital, chat, dan sosial media'],['Fokus','fokus dan depth of field'],['Exposure','exposure dan dynamic range'],['Warna','white balance dan warna']
     ];
     const qualities=['realistic skin texture','neutral iPhone RAW look','minimal HDR','natural asymmetry','fine sensor grain','plausible camera placement','anatomically natural hands','candid snapshot','HD crisp detail','consistent identity','consistent continuity','no warm filter'];
     const advancedFields={
@@ -190,7 +190,7 @@
     function randomize(){
       $$('[data-key]').forEach(sel=>{if(sel.parentElement.querySelector('.lock.locked'))return;const opts=findOptions(sel.dataset.key);if(opts.length)sel.value=pick(opts)});
       $$('[data-advanced]').forEach(sel=>sel.selectedIndex=Math.floor(Math.random()*sel.options.length));
-      if(!$('#time').value){const d=new Date(),parts=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(d);$('#time').value=`${parts.find(x=>x.type==='hour').value}.${parts.find(x=>x.type==='minute').value} WIB`}syncAllSmart();updateInspector();scheduleSave();
+      if(!$('#time').value){const d=new Date(),parts=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(d);$('#time').value=`${parts.find(x=>x.type==='hour').value}.${parts.find(x=>x.type==='minute').value} WIB`}applyOutfitMix($('#mixStyle').value);syncAllSmart();updateInspector();scheduleSave();
     }
     const mixScenarios={
       balanced:{context:['PAP random tanpa diminta','PAP mengabari keadaan','PAP kangen'],map:{'jenis foto':['selfie','candid','lifestyle'],'angle':['eye level','three-quarter','arm'],'pose':['duduk','berdiri','rambut'],'ekspresi':['soft','gentle','natural'],'framing':['chest','waist','wide'],'lokasi':['kamar','café','jendela'],'waktu dan pencahayaan':['soft','window','natural'],'outfit':['casual','baby tee','cardigan'],'efek kamera smartphone natural':['neutral','grain','natural']}},
@@ -201,11 +201,18 @@
       surprise:null
     };
     function smartPick(key,terms=[]){const opts=findOptions(key);const hits=opts.filter(v=>terms.some(t=>normalize(v).includes(normalize(t))));return pick(hits.length?hits:opts)}
+    function applyOutfitMix(style){
+      const mode=$('#contentMode').value||'sfw',allowed=arr=>arr.filter(v=>mode==='sfw'?!/flirty|naughty/i.test(v):mode==='romantic'?!/naughty/i.test(v):true),set=(key,value)=>{const el=$(`[data-key="${key}"]`);if(el&&!el.parentElement.querySelector('.lock.locked'))el.value=value||''},opts=key=>allowed(findOptions(key)),themed=(key,terms)=>{const all=opts(key),hits=all.filter(v=>terms.some(t=>normalize(v).includes(normalize(t))));return pick(hits.length?hits:all)};
+      const dressMode=Math.random()<.32,styleTerms={balanced:['basic','casual','minimal'],cute:['feminine','soft','pastel','coquette'],candid:['basic','casual','effortless'],cinematic:['formal','dark','velvet','leather','satin'],fashion:['street','y2k','party','tailored','flirty']}[style]||[];
+      if(dressMode){set('outfit atasan','');set('outfit bawahan','');set('outfit dress one piece',themed('outfit dress one piece',styleTerms))}else{set('outfit dress one piece','');set('outfit atasan',pick(opts('outfit atasan')));set('outfit bawahan',pick(opts('outfit bawahan')))}
+      set('outfit outerwear',Math.random()<.58?pick(opts('outfit outerwear')):'');set('outfit footwear',pick(opts('outfit footwear')));set('outfit accessories',pick(opts('outfit accessories')));set('outfit material dan tekstur',pick(opts('outfit material dan tekstur')));set('outfit vibe',themed('outfit vibe',styleTerms));
+      const coverageTerms={sfw:['strict sfw','standard coverage','high coverage','appropriate'],romantic:['date-night','standard coverage'],flirty:['flirty','secure'],naughty:['naughty','bold party','fully clothed']}[mode];set('outfit coverage',themed('outfit coverage',coverageTerms));set('outfit occasion',pick(opts('outfit occasion')));
+    }
     function applySmartMix(style=$('#mixStyle').value){
       if(style==='surprise')style=pick(['balanced','cute','candid','cinematic','fashion']); const sc=mixScenarios[style];
       $('#context').value=pick(sc.context); for(const sel of $$('[data-key]')){if(sel.parentElement.querySelector('.lock.locked'))continue;const terms=sc.map[sel.dataset.key]||[];sel.value=smartPick(sel.dataset.key,terms)}
       const now=new Date(),parts=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(now);$('#time').value=`${parts.find(x=>x.type==='hour').value}.${parts.find(x=>x.type==='minute').value} WIB`;
-      syncAllSmart();updateInspector();scheduleSave();return style;
+      applyOutfitMix(style);syncAllSmart();updateInspector();scheduleSave();return style;
     }
     function selected(){return Object.fromEntries($$('[data-key]').map(s=>[s.dataset.key,s.value]).filter(x=>x[1]))}
     function selectedAdvanced(){return Object.fromEntries($$('[data-advanced]').map(s=>[s.dataset.advanced,s.value]).filter(x=>x[1]&&!x[1].startsWith('auto')))}

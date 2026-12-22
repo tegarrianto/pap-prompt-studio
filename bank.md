@@ -1164,6 +1164,464 @@ Kumpulan opsi modular untuk menyusun prompt foto realistis, PAP, portrait, fashi
 - Outfit senada dengan lokasi
 - Outfit kontras dengan background
 
+### Outfit atasan
+
+- [SFW basic] crew-neck cotton T-shirt fitted
+- [SFW basic] crew-neck cotton T-shirt relaxed
+- [SFW basic] oversized heavyweight T-shirt
+- [SFW basic] graphic T-shirt regular fit
+- [SFW basic] long-sleeve crew-neck tee
+- [SFW basic] raglan baseball tee
+- [SFW basic] Henley top
+- [SFW basic] polo shirt
+- [SFW basic] knit polo top
+- [SFW basic] ribbed mock-neck top
+- [SFW basic] turtleneck top
+- [SFW basic] sleeveless mock-neck top
+- [SFW basic] button-up Oxford shirt
+- [SFW basic] linen button-up shirt
+- [SFW basic] flannel shirt
+- [SFW basic] denim shirt
+- [SFW basic] utility shirt
+- [SFW basic] camp-collar shirt
+- [SFW feminine] Peter Pan-collar blouse
+- [SFW feminine] sailor-collar blouse
+- [SFW feminine] pussy-bow blouse
+- [SFW feminine] ruffle-front blouse
+- [SFW feminine] pintuck blouse
+- [SFW feminine] puff-sleeve blouse
+- [SFW feminine] balloon-sleeve blouse
+- [SFW feminine] bishop-sleeve blouse
+- [SFW feminine] wrap blouse
+- [SFW feminine] peplum top
+- [SFW feminine] smocked top
+- [SFW feminine] square-neck blouse
+- [SFW feminine] boat-neck knit top
+- [SFW feminine] sweetheart-neck knit top
+- [SFW feminine] cropped cardigan buttoned as top
+- [SFW casual] fitted baby tee
+- [SFW casual] boxy cropped tee with full coverage
+- [SFW casual] ribbed tank with standard coverage
+- [SFW casual] athletic tank top
+- [SFW casual] sweater vest
+- [SFW casual] cable-knit vest
+- [SFW casual] knitted camisole layered over tee
+- [SFW casual] sweatshirt
+- [SFW casual] cropped sweatshirt with high-waist bottom
+- [SFW casual] pullover hoodie
+- [SFW casual] zip hoodie over basic top
+- [SFW modest] tunic blouse
+- [SFW modest] longline shirt
+- [SFW modest] high-neck pleated blouse
+- [SFW modest] opaque long-sleeve bodysuit
+- [Flirty non-explicit] fitted scoop-neck top
+- [Flirty non-explicit] fitted V-neck knit top
+- [Flirty non-explicit] off-shoulder knit top
+- [Flirty non-explicit] one-shoulder fitted top
+- [Flirty non-explicit] asymmetrical neckline top
+- [Flirty non-explicit] halter-neck top with full front coverage
+- [Flirty non-explicit] ruched fitted top
+- [Flirty non-explicit] satin cowl-neck camisole
+- [Flirty non-explicit] lace-trim camisole under outerwear
+- [Flirty non-explicit] corset-inspired structured top over shirt
+- [Flirty non-explicit] bustier-inspired top with blazer
+- [Flirty non-explicit] mesh long-sleeve layered over opaque camisole
+- [Flirty non-explicit] keyhole-neck top with minimal opening
+- [Flirty non-explicit] back-detail top with fully covered front
+- [Flirty non-explicit] tie-front blouse over opaque inner layer
+- [Flirty non-explicit] bandeau-style top under closed blazer
+
+### Outfit bawahan
+
+- [SFW basic] straight-leg jeans
+- [SFW basic] slim-straight jeans
+- [SFW basic] wide-leg jeans
+- [SFW basic] mom jeans
+- [SFW basic] boyfriend jeans
+- [SFW basic] bootcut jeans
+- [SFW basic] flare jeans
+- [SFW basic] barrel-leg jeans
+- [SFW basic] carpenter jeans
+- [SFW basic] denim culottes
+- [SFW basic] tailored straight trousers
+- [SFW basic] wide-leg tailored trousers
+- [SFW basic] pleated trousers
+- [SFW basic] tapered trousers
+- [SFW basic] cigarette pants
+- [SFW basic] palazzo pants
+- [SFW basic] culottes
+- [SFW basic] chinos
+- [SFW basic] linen trousers
+- [SFW basic] drawstring trousers
+- [SFW casual] cargo pants
+- [SFW casual] parachute pants
+- [SFW casual] utility pants
+- [SFW casual] jogger pants
+- [SFW casual] track pants
+- [SFW casual] sweatpants
+- [SFW casual] leggings with longline top
+- [SFW casual] ponte pants
+- [SFW casual] capri pants
+- [SFW casual] Bermuda shorts
+- [SFW casual] tailored shorts
+- [SFW casual] denim shorts mid-thigh
+- [SFW casual] cargo shorts
+- [SFW casual] linen shorts
+- [SFW casual] athletic shorts
+- [SFW feminine] A-line midi skirt
+- [SFW feminine] pleated midi skirt
+- [SFW feminine] satin midi skirt
+- [SFW feminine] denim midi skirt
+- [SFW feminine] tiered midi skirt
+- [SFW feminine] circle skirt
+- [SFW feminine] wrap midi skirt
+- [SFW feminine] pencil skirt knee-length
+- [SFW feminine] bias-cut midi skirt
+- [SFW feminine] maxi skirt
+- [SFW feminine] flowy tiered maxi skirt
+- [SFW feminine] tennis skirt with safety shorts
+- [SFW feminine] pleated mini skirt with safety shorts
+- [SFW feminine] A-line mini skirt with safety shorts
+- [Flirty non-explicit] fitted mini skirt with opaque coverage
+- [Flirty non-explicit] faux-leather mini skirt with safety shorts
+- [Flirty non-explicit] ruched mini skirt with secure coverage
+- [Flirty non-explicit] slit midi skirt with controlled slit
+- [Flirty non-explicit] wrap mini skirt with built-in shorts
+- [Flirty non-explicit] high-waist tailored short shorts with full coverage
+- [Flirty non-explicit] fitted knit midi skirt
+- [Flirty non-explicit] satin bias midi skirt
+- [Flirty non-explicit] low-rise baggy jeans with fully covered top
+
+### Outfit dress one piece
+
+- [SFW basic] T-shirt dress
+- [SFW basic] shirt dress
+- [SFW basic] sweater dress knee-length
+- [SFW basic] ribbed knit midi dress
+- [SFW basic] denim dress
+- [SFW basic] utility dress
+- [SFW basic] polo dress
+- [SFW basic] apron dress layered over blouse
+- [SFW feminine] A-line midi dress
+- [SFW feminine] fit-and-flare dress
+- [SFW feminine] wrap midi dress
+- [SFW feminine] empire-waist dress
+- [SFW feminine] tea dress
+- [SFW feminine] prairie dress
+- [SFW feminine] tiered maxi dress
+- [SFW feminine] floral sundress
+- [SFW feminine] puff-sleeve dress
+- [SFW feminine] smocked midi dress
+- [SFW feminine] square-neck midi dress
+- [SFW feminine] boat-neck dress
+- [SFW feminine] shift dress
+- [SFW feminine] sheath dress knee-length
+- [SFW feminine] pinafore dress over fitted tee
+- [SFW formal] tailored midi dress
+- [SFW formal] blazer dress knee-length
+- [SFW formal] cocktail midi dress
+- [SFW formal] column gown
+- [SFW formal] A-line evening gown
+- [SFW formal] ball gown
+- [SFW formal] mermaid gown
+- [SFW formal] pleated chiffon gown
+- [SFW modest] long-sleeve maxi dress
+- [SFW modest] high-neck pleated dress
+- [SFW modest] kaftan dress
+- [SFW modest] abaya-inspired dress
+- [Flirty non-explicit] fitted knit mini dress with secure coverage
+- [Flirty non-explicit] bodycon midi dress
+- [Flirty non-explicit] off-shoulder midi dress
+- [Flirty non-explicit] one-shoulder midi dress
+- [Flirty non-explicit] halter-neck midi dress
+- [Flirty non-explicit] satin slip midi dress
+- [Flirty non-explicit] ruched mini dress with full lining
+- [Flirty non-explicit] corset-inspired midi dress
+- [Flirty non-explicit] backless midi dress with controlled coverage
+- [Flirty non-explicit] tasteful side-cutout midi dress
+- [Flirty non-explicit] velvet fitted dress
+- [Flirty non-explicit] sequin mini dress with secure coverage
+- [Flirty non-explicit] cowl-neck satin dress
+- [Flirty non-explicit] wrap mini dress with safety shorts
+- [Flirty non-explicit] asymmetrical hem dress
+- [SFW one-piece] tailored jumpsuit
+- [SFW one-piece] utility jumpsuit
+- [SFW one-piece] denim jumpsuit
+- [SFW one-piece] wide-leg jumpsuit
+- [SFW one-piece] belted boiler suit
+- [SFW one-piece] linen romper with mid-thigh coverage
+- [SFW one-piece] playsuit with built-in shorts
+- [Sporty one-piece] tennis dress with built-in shorts
+- [Sporty one-piece] unitard with oversized cover-up
+
+### Outfit outerwear
+
+- classic single-breasted blazer
+- oversized blazer
+- cropped blazer
+- double-breasted blazer
+- tuxedo blazer
+- tweed jacket
+- bouclé jacket
+- denim jacket
+- cropped denim jacket
+- trucker jacket
+- leather biker jacket
+- faux-leather blazer
+- bomber jacket
+- varsity jacket
+- racing jacket
+- Harrington jacket
+- field jacket
+- utility jacket
+- chore jacket
+- safari jacket
+- windbreaker
+- track jacket
+- coach jacket
+- anorak
+- rain shell
+- puffer jacket
+- puffer vest
+- quilted jacket
+- fleece jacket
+- shearling jacket
+- aviator jacket
+- trench coat
+- mac coat
+- wool overcoat
+- wrap coat
+- peacoat
+- duffle coat
+- longline coat
+- cropped cardigan
+- classic cardigan
+- oversized cardigan
+- longline cardigan
+- bolero cardigan
+- cable-knit cardigan
+- shrug
+- kimono jacket
+- linen overshirt
+- flannel overshirt
+- sheer overshirt over opaque base
+- beach cover-up shirt
+
+### Outfit footwear
+
+- clean white sneakers
+- retro sneakers
+- chunky sneakers
+- platform sneakers
+- canvas sneakers
+- running shoes
+- training shoes
+- ballet flats
+- Mary Jane flats
+- pointed flats
+- loafers
+- penny loafers
+- platform loafers
+- Oxford shoes
+- Derby shoes
+- moccasins
+- slingback flats
+- kitten heels
+- block heels
+- pumps
+- slingback heels
+- platform heels
+- strappy heels
+- heeled mules
+- flat mules
+- leather sandals
+- fisherman sandals
+- sport sandals
+- slide sandals
+- espadrilles
+- ankle boots
+- Chelsea boots
+- combat boots
+- biker boots
+- cowboy boots
+- knee-high boots
+- heeled boots
+- rain boots
+- hiking boots
+- fuzzy house slippers
+- clean indoor socks
+
+### Outfit accessories
+
+- no accessories, clean minimal styling
+- small hoop earrings
+- pearl studs
+- statement earrings
+- delicate pendant necklace
+- layered necklaces
+- pearl necklace
+- ribbon choker
+- silk neck scarf
+- slim leather belt
+- statement belt
+- waist chain over fully covered outfit
+- classic wristwatch
+- stack of slim bracelets
+- baseball cap
+- beanie
+- bucket hat
+- beret
+- straw hat
+- headband
+- ribbon hair bow
+- claw clip
+- clear-frame glasses
+- oval sunglasses
+- cat-eye sunglasses
+- tote bag
+- canvas shoulder bag
+- mini shoulder bag
+- structured handbag
+- crossbody bag
+- baguette bag
+- backpack
+- headphones
+- leg warmers
+- knee-high socks
+- sheer tights
+- opaque tights
+- patterned socks
+
+### Outfit material dan tekstur
+
+- smooth cotton jersey
+- ribbed cotton
+- heavyweight cotton
+- washed denim
+- raw denim
+- linen
+- linen blend
+- poplin
+- Oxford cloth
+- satin
+- silk-like satin
+- chiffon
+- georgette
+- organza overlay
+- velvet
+- corduroy
+- tweed
+- bouclé
+- cable knit
+- fine-gauge knit
+- ribbed knit
+- crochet
+- lace overlay with opaque lining
+- faux leather
+- suede
+- fleece
+- terry cloth
+- mesh layered over opaque base
+- sequins
+- metallic fabric
+- utility canvas
+- technical nylon
+
+### Outfit vibe
+
+- clean minimal basics
+- effortless casual
+- Korean casual
+- Korean feminine
+- preppy campus
+- smart casual
+- creative-office
+- corporate polished
+- quiet luxury
+- old-money leisure
+- clean-girl neutral
+- soft-girl pastel
+- coquette ribbon styling
+- balletcore
+- cottagecore
+- dark academia
+- light academia
+- normcore
+- gorpcore
+- techwear
+- sporty athleisure
+- tennis club
+- streetwear
+- Y2K
+- soft grunge
+- punk-inspired
+- gothic romantic
+- bohemian
+- coastal grandmother
+- resort chic
+- Parisian casual
+- Scandinavian minimal
+- Japanese city casual
+- vintage 1950s
+- mod 1960s
+- disco 1970s
+- sporty 1980s
+- minimalist 1990s
+- early-2000s pop
+- flirty date-night non-explicit
+- bold party fully clothed
+
+### Outfit coverage
+
+- strict SFW full coverage
+- SFW casual standard coverage
+- SFW modest high coverage
+- office-appropriate coverage
+- campus-appropriate coverage
+- sporty secure coverage
+- date-night standard coverage
+- flirty fitted but fully clothed
+- flirty neckline with controlled coverage
+- flirty short hem with built-in safety shorts
+- bold party styling with secure opaque coverage
+- Naughty 18+ non-explicit, fully clothed, no exposed intimate areas
+
+### Outfit occasion
+
+- staying at home
+- casual errand
+- coffee run
+- mall day
+- campus lecture
+- library study session
+- creative office
+- corporate office
+- job interview
+- presentation day
+- dinner date
+- casual lunch date
+- movie date
+- café date
+- museum date
+- concert night
+- birthday party
+- rooftop evening
+- wedding guest
+- graduation
+- formal gala
+- family gathering
+- holiday celebration
+- airport travel
+- city sightseeing
+- tropical vacation
+- beach walk
+- light workout
+- pilates class
+- tennis session
+- hiking trip
+- rainy commute
+- cozy sleepwear moment
+
 ## Formula kombinasi cepat
 
 Gunakan struktur berikut:
