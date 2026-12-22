@@ -24,6 +24,7 @@ Generator prompt foto modern yang membaca seluruh pilihan dari `bank.md`.
 - Beginner-friendly onboarding dengan tiga jalur, guided progress, quick-start directions, mode pemula, contextual tooltips, dan karakter pixel interaktif bernama Pipi
 - Distraction-free help: Pipi minimized secara default tanpa pop-up otomatis, plus Bikini Only Lock yang menonaktifkan dan menghapus seluruh komponen outfit yang bertabrakan
 - Real-time preview pipeline untuk semua kontrol, dengan live prompt dan visual mock preview yang merespons mode, scene, camera, lighting, flash, color treatment, framing, serta camera imperfections
+- Dedicated 21+ Auto Mix engine dengan bank adult-only non-explicit tersendiri untuk photo type, angle, pose, expression, framing, location, lighting, mood, camera effects, context, outfit, material, dan jalur bikini-only
 
 ## Menjalankan lokal
 

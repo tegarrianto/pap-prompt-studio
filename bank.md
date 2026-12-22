@@ -2678,6 +2678,252 @@ Contoh:
 - Jam, cuaca, pakaian, rambut, dan cahaya harus mengikuti cerita sebelumnya.
 - Foto yang dikirim ke pacar sebaiknya terasa punya maksud emosional, bukan sekadar pose acak.
 
+### 21+ photo type non explicit
+
+- [21+ Mature] private smartphone fashion portrait
+- [21+ Mature] intimate editorial selfie, non-explicit
+- [21+ Mature] direct-flash bedroom fashion snapshot
+- [21+ Mature] poolside mature swimwear portrait
+- [21+ Mature] hotel-room fashion editorial
+- [21+ Mature] dressing-room outfit reveal
+- [21+ Mature] low-light nightlife portrait
+- [21+ Mature] mirror fashion study with secure coverage
+- [21+ Mature] cinematic boudoir-inspired fashion portrait, fully covered intimate areas
+- [21+ Mature] candid morning-after fashion portrait, sober subject
+- [21+ Mature] silhouette-focused mature portrait
+- [21+ Mature] close personal selfie with confident energy
+- [21+ Mature] luxury suite lifestyle fashion photo
+- [21+ Mature] wet-look pool fashion portrait
+- [21+ Mature] private balcony night portrait
+
+### 21+ camera angle non explicit
+
+- [21+ Mature] eye-level intimate portrait angle
+- [21+ Mature] slight high angle from arm's length
+- [21+ Mature] controlled low angle with natural anatomy
+- [21+ Mature] three-quarter 45-degree fashion angle
+- [21+ Mature] side-profile close angle
+- [21+ Mature] over-the-shoulder fashion angle
+- [21+ Mature] top-down reclining portrait with secure coverage
+- [21+ Mature] mirror angle from waist height
+- [21+ Mature] bedside timer at eye level
+- [21+ Mature] floor-level editorial angle, non-explicit
+- [21+ Mature] doorway observational angle
+- [21+ Mature] close front-camera angle with direct eye contact
+- [21+ Mature] 0.5x environmental bedroom angle
+- [21+ Mature] pool-edge camera angle
+- [21+ Mature] backlit silhouette side angle
+
+### 21+ pose non explicit
+
+- [21+ Mature] one hand combing through hair, shoulders relaxed
+- [21+ Mature] seated on bed edge with legs crossed naturally
+- [21+ Mature] reclining sideways while supporting head with one hand
+- [21+ Mature] standing with one hip shifted and one hand at waist
+- [21+ Mature] looking back over shoulder with secure coverage
+- [21+ Mature] kneeling upright on bed with neutral leg position
+- [21+ Mature] sitting against headboard with knees loosely bent
+- [21+ Mature] adjusting a secure bikini strap at the shoulder only
+- [21+ Mature] resting one hand on upper thigh, non-explicit
+- [21+ Mature] holding an oversized shirt closed at the front
+- [21+ Mature] wrapping arms lightly around torso
+- [21+ Mature] stretching both arms above head while fully covered
+- [21+ Mature] leaning against doorway with ankles crossed
+- [21+ Mature] sitting sideways on chair with elegant posture
+- [21+ Mature] touching lower lip lightly with fingertip
+- [21+ Mature] one hand behind neck, other resting at waist
+- [21+ Mature] lying on stomach with feet raised behind
+- [21+ Mature] sitting at pool edge with legs in water
+- [21+ Mature] turning torso slightly toward camera
+- [21+ Mature] holding phone near chest for mirror selfie
+- [21+ Mature] pulling blanket to upper waist with outfit fully visible above
+- [21+ Mature] walking slowly toward camera in hotel room
+- [21+ Mature] leaning forward slightly with hands on knees, secure framing
+- [21+ Mature] sitting on vanity counter with legs crossed
+- [21+ Mature] adjusting hair tie with both hands
+
+### 21+ expression non explicit
+
+- [21+ Mature] confident direct gaze
+- [21+ Mature] soft bedroom eyes, non-explicit
+- [21+ Mature] subtle closed-lip smirk
+- [21+ Mature] playful lip bite without exaggeration
+- [21+ Mature] relaxed half-smile
+- [21+ Mature] calm intense eye contact
+- [21+ Mature] teasing raised eyebrow
+- [21+ Mature] dreamy gaze away from camera
+- [21+ Mature] slightly flushed but sober expression
+- [21+ Mature] composed editorial expression
+- [21+ Mature] gentle pout
+- [21+ Mature] knowing smile toward mirror
+- [21+ Mature] shy glance through eyelashes
+- [21+ Mature] confident chin-up expression
+- [21+ Mature] soft laugh after posing
+- [21+ Mature] mysterious side glance
+- [21+ Mature] relaxed post-shower glow, fully dressed
+- [21+ Mature] serene eyes with glossy lips
+- [21+ Mature] playful tongue-in-cheek smile without tongue exposure
+- [21+ Mature] neutral face with strong eye contact
+
+### 21+ framing non explicit
+
+- [21+ Mature] close-up face and shoulders
+- [21+ Mature] upper-chest portrait with secure outfit coverage
+- [21+ Mature] waist-up mature fashion framing
+- [21+ Mature] three-quarter body fashion portrait
+- [21+ Mature] full-body outfit reveal
+- [21+ Mature] seated full-body environmental frame
+- [21+ Mature] vertical mirror frame from head to knees
+- [21+ Mature] wide 0.5x bedroom environment
+- [21+ Mature] tight crop emphasizing expression and styling
+- [21+ Mature] side-profile torso portrait with secure crop
+- [21+ Mature] silhouette full-body frame
+- [21+ Mature] poolside three-quarter frame
+- [21+ Mature] diagonal composition with negative space
+- [21+ Mature] foreground sheets framing the subject without covering camera
+- [21+ Mature] doorway frame around full outfit
+
+### 21+ location non explicit
+
+- [21+ Mature] tidy bedroom with dim practical lamps
+- [21+ Mature] luxury hotel room with city lights
+- [21+ Mature] private poolside at blue hour
+- [21+ Mature] dressing room with full-length mirror
+- [21+ Mature] apartment bedroom near a large window
+- [21+ Mature] hotel balcony at night
+- [21+ Mature] bathroom vanity with dry, safe floor
+- [21+ Mature] lounge sofa in a private suite
+- [21+ Mature] rooftop lounge after closing hours
+- [21+ Mature] walk-in wardrobe
+- [21+ Mature] studio set styled like a bedroom
+- [21+ Mature] resort cabana with curtains
+- [21+ Mature] pool steps with calm water
+- [21+ Mature] bedside area with neutral sheets
+- [21+ Mature] neon-lit hotel corridor
+- [21+ Mature] apartment kitchen after midnight
+- [21+ Mature] private spa relaxation room
+- [21+ Mature] window seat overlooking city lights
+- [21+ Mature] minimalist loft bedroom
+- [21+ Mature] vanity corner with soft mirror bulbs
+
+### 21+ lighting non explicit
+
+- [21+ Mature] cool direct flash with deep background shadows
+- [21+ Mature] soft red ambient light mixed with cool flash
+- [21+ Mature] dim bedside lamp with neutral skin tone
+- [21+ Mature] blue-hour window light
+- [21+ Mature] neon magenta and cyan spill
+- [21+ Mature] warm practical lamps with neutral camera white balance
+- [21+ Mature] strong window backlight for secure silhouette
+- [21+ Mature] bounced flash from white ceiling
+- [21+ Mature] low-key side lighting with visible skin texture
+- [21+ Mature] softbox-style window light
+- [21+ Mature] bathroom mirror lighting
+- [21+ Mature] pool reflections on skin and background
+- [21+ Mature] sunrise light through sheer curtains
+- [21+ Mature] hard direct flash with crisp shadow
+- [21+ Mature] projector texture across background, not intimate areas
+
+### 21+ mood non explicit
+
+- [21+ Mature] confident and privately playful
+- [21+ Mature] teasing but composed
+- [21+ Mature] luxurious and self-assured
+- [21+ Mature] intimate fashion mood without sexual activity
+- [21+ Mature] daring outfit reveal for an adult partner
+- [21+ Mature] calm, mature, and mysterious
+- [21+ Mature] affectionate private check-in
+- [21+ Mature] bold nightlife energy
+- [21+ Mature] relaxed poolside confidence
+- [21+ Mature] post-shower fashion confidence, fully dressed
+- [21+ Mature] soft late-night longing
+- [21+ Mature] playful anticipation before a date
+- [21+ Mature] editorial cool-girl attitude
+- [21+ Mature] cozy private-room confidence
+- [21+ Mature] glamorous hotel-night mood
+
+### 21+ camera effect non explicit
+
+- [21+ Mature] authentic smartphone direct flash
+- [21+ Mature] slight front-camera softness
+- [21+ Mature] fine low-light sensor grain
+- [21+ Mature] mild lens-smudge glow around practical lights
+- [21+ Mature] tiny camera shake for candid realism
+- [21+ Mature] subtle JPEG compression
+- [21+ Mature] cool auto white balance
+- [21+ Mature] highlight clipping from direct flash
+- [21+ Mature] portrait-mode edge imperfection
+- [21+ Mature] 0.5x edge stretch kept away from face
+- [21+ Mature] disposable-camera color response
+- [21+ Mature] restrained halation around neon lights
+- [21+ Mature] slightly missed focus for spontaneous feel
+- [21+ Mature] mirror reflection flare
+- [21+ Mature] minimal HDR with natural shadows
+
+### 21+ context non explicit
+
+- [21+ Mature] private outfit reveal for adult partner
+- [21+ Mature] late-night PAP after getting ready
+- [21+ Mature] asking which mature fashion look is better
+- [21+ Mature] confident hotel-room outfit check
+- [21+ Mature] poolside bikini reveal with secure coverage
+- [21+ Mature] teasing good-night photo, non-explicit
+- [21+ Mature] private direct-flash selfie before a date
+- [21+ Mature] post-shower outfit reveal while fully dressed
+- [21+ Mature] adult-only anniversary fashion portrait
+- [21+ Mature] playful mirror selfie sent privately
+- [21+ Mature] cinematic late-night check-in
+- [21+ Mature] resort-night swimwear portrait
+- [21+ Mature] mature fashion surprise photo
+- [21+ Mature] private confident selfie after makeup
+- [21+ Mature] bold but non-explicit photo for partner
+
+### 21+ outfit non explicit
+
+- [21+ Mature] opaque lace-trim bodysuit with secure full intimate coverage
+- [21+ Mature] satin slip mini dress with secure bust coverage
+- [21+ Mature] fitted halter mini dress with opaque lining
+- [21+ Mature] one-shoulder bodycon dress with secure coverage
+- [21+ Mature] corset-inspired top with opaque cups and fitted skirt
+- [21+ Mature] satin camisole with secure neckline and matching shorts
+- [21+ Mature] fitted off-shoulder knit mini dress
+- [21+ Mature] opaque cutout dress with cutouts limited to waist and back
+- [21+ Mature] lace-overlay mini dress with full opaque lining
+- [21+ Mature] long-sleeve mesh top over opaque fitted camisole and mini skirt
+- [21+ Mature] structured bustier-style top with opaque coverage and tailored shorts
+- [21+ Mature] secure bralette-style crop top layered under an open satin shirt with high-waist shorts
+- [21+ Mature] backless halter dress with secure front coverage
+- [21+ Mature] thigh-slit satin midi dress with opaque lining
+- [21+ Mature] fitted tube dress with secure no-slip construction
+- [21+ Mature] opaque plunge-look bodysuit using illusion mesh for coverage
+- [21+ Mature] wrap mini dress secured with concealed fastener and safety shorts
+- [21+ Mature] velvet mini dress with square neckline
+- [21+ Mature] fitted ribbed tank dress with side slit
+- [21+ Mature] opaque strappy bodysuit under a tailored blazer worn open
+- [21+ Mature] satin pajama camisole and shorts set with secure coverage
+- [21+ Mature] fitted crop top and low-rise mini skirt with safety shorts
+- [21+ Mature] asymmetric one-piece fashion outfit with waist cutout
+- [21+ Mature] bandeau-style top with secure grip and high-waist fitted skirt
+- [21+ Mature] opaque wet-look mini dress, non-transparent
+- [21+ Mature] lace-up back dress with fully covered front
+- [21+ Mature] fitted romper with deep-V illusion panel
+- [21+ Mature] cowl-neck satin dress with secure inner panel
+- [21+ Mature] opaque monokini-inspired fashion bodysuit with secure coverage
+- [21+ Mature] longline bralette-inspired top with opaque cups and matching high-waist shorts
+
+### 21+ material non explicit
+
+- [21+ Mature] opaque satin with soft sheen
+- [21+ Mature] velvet with deep light absorption
+- [21+ Mature] lined lace overlay
+- [21+ Mature] ribbed stretch knit
+- [21+ Mature] opaque wet-look fabric
+- [21+ Mature] matte stretch jersey
+- [21+ Mature] silk-like charmeuse with opaque lining
+- [21+ Mature] structured corsetry fabric with soft lining
+- [21+ Mature] metallic lamé with full lining
+- [21+ Mature] mesh used only over opaque base fabric
+
 ### After party scene
 
 - [21+ After Party] Kamar hotel berantakan setelah pesta
