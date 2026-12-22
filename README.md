@@ -18,6 +18,7 @@ Generator prompt foto modern yang membaca seluruh pilihan dari `bank.md`.
 - Variant result cards terpisah dengan Copy, Regenerate, Favorite, Download, inline editing, dan Compare mode per prompt
 - Content modes SFW, Romantic, Flirty, dan Naughty 18+ non-explicit dengan flirt intensity, outfit coverage, safety guardrails, dan Convert to SFW per prompt
 - 462 komponen outfit terstruktur (atasan, bawahan, dress, outerwear, footwear, aksesori, material, vibe, coverage, occasion) dengan compatibility-aware outfit mixer
+- Coverage spectrum terpisah untuk SFW covered, SFW skin-showing, Flirty controlled, 18+ suggestive non-explicit, dan mature non-explicit boundary
 
 ## Menjalankan lokal
 

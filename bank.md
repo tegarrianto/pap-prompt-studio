@@ -1575,6 +1575,11 @@ Kumpulan opsi modular untuk menyusun prompt foto realistis, PAP, portrait, fashi
 
 - strict SFW full coverage
 - SFW casual standard coverage
+- SFW skin-showing: sleeveless, midriff, shoulders, or legs visible without intimate exposure
+- SFW beach-safe coverage: standard swimwear or cover-up in an appropriate setting
+- SFW open-back controlled coverage
+- SFW crop top paired with high-waist bottom
+- SFW mini hem paired with built-in safety shorts
 - SFW modest high coverage
 - office-appropriate coverage
 - campus-appropriate coverage
@@ -1583,8 +1588,81 @@ Kumpulan opsi modular untuk menyusun prompt foto realistis, PAP, portrait, fashi
 - flirty fitted but fully clothed
 - flirty neckline with controlled coverage
 - flirty short hem with built-in safety shorts
+- flirty shoulder-and-collarbone emphasis
+- flirty open-back styling with secure front coverage
+- flirty side-waist cutout with opaque lining
+- flirty sheer layer over opaque base garment
+- flirty bralette-inspired top under open outerwear with secure coverage
 - bold party styling with secure opaque coverage
-- Naughty 18+ non-explicit, fully clothed, no exposed intimate areas
+- 18+ suggestive non-explicit: skin-showing but intimate areas securely covered
+- 18+ suggestive non-explicit: lingerie-inspired fashion with opaque coverage
+- 18+ suggestive non-explicit: deep neckline with secure construction
+- 18+ suggestive non-explicit: high slit with controlled pose and coverage
+- 18+ suggestive non-explicit: sheer fabric only over opaque panels
+- 18+ suggestive non-explicit: bralette and high-waist bottom with outer layer
+- 18+ suggestive non-explicit: satin sleepwear with secure button placement
+- 18+ suggestive non-explicit: tasteful boudoir styling, no nudity
+- NSFW-labeled mature non-explicit boundary: no nudity, no exposed intimate areas, no sexual acts
+
+### Outfit skin showing safe
+
+- cropped baby tee + high-waist jeans
+- cropped ribbed tank + high-waist wide-leg trousers
+- sleeveless mock-neck top + midi skirt
+- square-neck tank + relaxed linen trousers
+- one-shoulder top + tailored trousers
+- off-shoulder knit + high-waist jeans
+- halter top with full front coverage + maxi skirt
+- open-back top with secure front + wide-leg pants
+- tasteful keyhole top + tailored skirt
+- fitted scoop-neck top + straight jeans
+- tube-style top under oversized blazer + trousers
+- corset-inspired top over opaque inner layer + jeans
+- satin camisole + cardigan + midi skirt
+- mesh top over opaque fitted camisole + cargo pants
+- cropped hoodie + high-waist joggers
+- tennis crop top + tennis skirt with safety shorts
+- sports bra + high-waist leggings + zip jacket for workout context
+- fitted gym tank + biker shorts for workout context
+- mini skirt with safety shorts + oversized knit
+- tailored short shorts + long-sleeve blouse
+- wrap mini skirt with built-in shorts + fitted tee
+- side-slit midi skirt + fitted knit top
+- open-back midi dress with controlled coverage
+- tasteful side-cutout midi dress with opaque lining
+- off-shoulder fitted midi dress
+- one-shoulder ruched midi dress
+- halter-neck midi dress with secure bust coverage
+- satin slip midi dress with secure neckline
+- standard one-piece swimsuit + oversized linen shirt
+- high-waist bikini + longline beach cover-up for adult beach context
+- bikini top + high-waist linen trousers + open beach shirt
+- bandeau swimsuit + sarong for adult resort context
+- rash guard crop set + high-waist swim bottom
+- crochet beach dress over standard swimwear
+
+### Outfit mature suggestive non explicit
+
+- satin camisole + matching lounge shorts + long robe, secure coverage
+- satin pajama shirt partially open over opaque bralette-style top
+- lace-trim camisole + high-waist satin trousers
+- structured bralette-inspired top + oversized blazer + tailored trousers
+- opaque corset-inspired top + high-waist midi skirt
+- bodysuit-style top with opaque panels + wide-leg trousers
+- sheer long-sleeve layer over opaque crop camisole + high-waist pants
+- lace overlay top with opaque lining + fitted midi skirt
+- deep V-neck blazer with secure opaque inner panel
+- off-shoulder fitted top + high-waist mini skirt with safety shorts
+- backless satin midi dress with secure side coverage
+- high-slit evening dress with controlled seated or standing pose
+- side-cutout dress with no under-bust or intimate-area exposure
+- cowl-neck slip dress with secure neckline and fashion tape styling
+- velvet bodycon midi dress with long sleeves
+- fitted mini dress + thigh-high boots, fully clothed
+- oversized white shirt over opaque bralette-style top + high-waist shorts
+- boudoir-inspired satin robe over opaque lounge set
+- corset-detail dress with opaque cups and full lining
+- sheer skirt overlay over opaque mini lining
 
 ### Outfit occasion
 
