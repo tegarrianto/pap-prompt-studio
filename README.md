@@ -22,6 +22,7 @@ Generator prompt foto modern yang membaca seluruh pilihan dari `bank.md`.
 - 50 pilihan bikini/swimwear, 20 mature heat styling presets, heat intensity 1–10, serta upload galeri terpisah untuk wajah, outfit, dan lokasi
 - Dua mode dewasa terpisah: 21+ Mature NSFW non-explicit dan 21+ After Party dengan scene, kondisi, jejak pesta, recovery action, serta conflict guard untuk intoxication
 - Beginner-friendly onboarding dengan tiga jalur, guided progress, quick-start directions, mode pemula, contextual tooltips, dan karakter pixel interaktif bernama Pipi
+- Distraction-free help: Pipi minimized secara default tanpa pop-up otomatis, plus Bikini Only Lock yang menonaktifkan dan menghapus seluruh komponen outfit yang bertabrakan
 
 ## Menjalankan lokal
 
