@@ -15,3 +15,13 @@ button,input,select,textarea{touch-action:manipulation}
 /* v4.4: six intensity choices remain readable on every viewport */
 .segmented{grid-template-columns:repeat(auto-fit,minmax(92px,1fr))}
 @media(max-width:760px){.segmented{grid-template-columns:repeat(2,minmax(0,1fr))}.segmented button{border-bottom:2px solid var(--ink);font-size:.7rem;min-height:48px}}
+
+/* v4.6: stable manual touch controls inside labels and drawers */
+@media(max-width:760px){
+ .form-grid label{isolation:isolate;overflow:visible}
+ .manual-trigger{position:relative;z-index:5;pointer-events:auto!important;-webkit-tap-highlight-color:transparent}
+ .manual-option-panel:not([hidden]){position:relative;z-index:6;display:grid!important;visibility:visible!important;pointer-events:auto!important}
+ .manual-option{position:relative;z-index:7;pointer-events:auto!important;touch-action:manipulation}
+ details.drawer.mobile-active>summary{pointer-events:auto!important}
+ details.drawer.mobile-active[open]>.drawer-body{display:block!important;visibility:visible!important}
+}
