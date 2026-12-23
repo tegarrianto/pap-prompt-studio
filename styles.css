@@ -9,3 +9,9 @@ button,input,select,textarea{touch-action:manipulation}
 .form-grid select{min-height:52px;position:relative;z-index:2;pointer-events:auto!important;cursor:pointer;-webkit-appearance:menulist;appearance:auto;padding:.65rem 2.25rem .65rem .65rem}
 .drawer summary{min-height:58px;position:relative;z-index:3;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 @media(max-width:760px){.drawer.mobile-active{display:block!important}.drawer.mobile-active .drawer-body{position:relative;z-index:2}.toggle-grid{display:grid;grid-template-columns:1fr}.toggle-grid .check-row{border:2px solid var(--ink);background:var(--paper);padding:.55rem}.form-grid label{position:relative}.form-grid select{font-size:16px}}
+.manual-trigger,.manual-option-panel{display:none}
+@media(max-width:760px){.manual-trigger{display:block;width:100%;min-height:48px;margin-top:.4rem;border:2px solid var(--ink);background:var(--accent);color:var(--ink);font-weight:900;box-shadow:var(--shadow-sm)}.manual-option-panel:not([hidden]){display:grid;grid-template-columns:1fr;gap:.4rem;max-height:310px;overflow:auto;margin-top:.5rem;padding:.55rem;border:2px solid var(--ink);background:var(--support)}.manual-option{min-height:46px;border:2px solid var(--ink);background:var(--white);color:var(--ink);padding:.55rem;text-align:left;font-weight:750}.manual-option.active{background:var(--accent)}.form-grid select{display:none}}
+
+/* v4.4: six intensity choices remain readable on every viewport */
+.segmented{grid-template-columns:repeat(auto-fit,minmax(92px,1fr))}
+@media(max-width:760px){.segmented{grid-template-columns:repeat(2,minmax(0,1fr))}.segmented button{border-bottom:2px solid var(--ink);font-size:.7rem;min-height:48px}}
